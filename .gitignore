@@ -1,0 +1,20 @@
+# os
+.DS_Store
+Thumbs.db
+
+# scans and photos of handwritten work — keep these local, they're often
+# personal (names, addresses, BSN on practice formulieren)
+*.jpg
+*.jpeg
+*.png
+*.pdf
+*.heic
+scans/
+
+# ...but let a deliberately committed exam handout through
+!**/handouts/**
+
+# editor
+.vscode/
+.idea/
+*.swp
