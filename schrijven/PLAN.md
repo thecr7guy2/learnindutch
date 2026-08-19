@@ -150,7 +150,7 @@ minutes go into content instead of into wondering how to start.
 
 | tier | do |
 |---|---|
-| 🟥 **VLOER** | Write out the skeleton from memory. Then the *Zinnen* deck in the Kaartenbak, type mode. No email. |
+| 🟥 **VLOER** | Write out the skeleton from memory. Then the *Phrases* deck in the Kaartenbak, Type mode. No email. |
 | 🟨 **KERN** | `/start e-mail structuur en register` → build the chunk bank → `/schrijf email` ×2, timed → `/wrap` |
 | 🟩 **EXTRA** | + a third email in a different register, + `/schrijf vrij` |
 
@@ -182,7 +182,7 @@ safer error.
 **Done when:** you can produce a complete email with all five slots and all
 bullet points addressed, in 12 minutes, without looking at the skeleton.
 
-**Every day from here, in dead time:** the *Zinnen* deck in the Kaartenbak, type
+**Every day from here, in dead time:** the *Phrases* deck in the Kaartenbak, Type
 mode. Not flip mode — the exam is handwritten and spelling is marked, so the only
 useful drill is producing the phrase, not recognising it.
 

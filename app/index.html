@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="nl">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -275,18 +275,18 @@ footer button:hover{color:var(--bad)}
     <h1>Kaartenbak</h1>
     <span class="sub">Inburgering&nbsp;A2</span>
     <span class="spacer"></span>
-    <button class="iconbtn" id="themeBtn" title="Licht / donker">◐&nbsp;Thema</button>
+    <button class="iconbtn" id="themeBtn" title="Light / dark">◐&nbsp;Theme</button>
   </header>
 
   <nav class="rail" id="rail" role="tablist" aria-label="Decks"></nav>
 
   <div class="strip">
-    <div class="seg" role="group" aria-label="Modus">
-      <button id="mFlip" aria-pressed="true">Kijken</button>
-      <button id="mType" aria-pressed="false">Schrijven</button>
-      <button id="mList" aria-pressed="false">Lijst</button>
+    <div class="seg" role="group" aria-label="Mode">
+      <button id="mFlip" aria-pressed="true">Flip</button>
+      <button id="mType" aria-pressed="false">Type</button>
+      <button id="mList" aria-pressed="false">List</button>
     </div>
-    <div class="seg" role="group" aria-label="Richting" id="dirSeg">
+    <div class="seg" role="group" aria-label="Direction" id="dirSeg">
       <button id="dNlEn" aria-pressed="true">NL&nbsp;→&nbsp;EN</button>
       <button id="dEnNl" aria-pressed="false">EN&nbsp;→&nbsp;NL</button>
     </div>
@@ -303,9 +303,9 @@ footer button:hover{color:var(--bad)}
   </div>
 
   <footer>
-    <span id="footNote">Spatie&nbsp;=&nbsp;omdraaien · 1&nbsp;=&nbsp;nog&nbsp;eens · 2&nbsp;=&nbsp;gewust</span>
+    <span id="footNote">Space&nbsp;=&nbsp;flip · 1&nbsp;=&nbsp;again · 2&nbsp;=&nbsp;got&nbsp;it</span>
     <span class="spacer"></span>
-    <button id="resetBtn">Voortgang wissen</button>
+    <button id="resetBtn">Reset progress</button>
   </footer>
 </div>
 
@@ -435,98 +435,98 @@ const bijvoeglijk = [
 
 const P = (nl,en,type,note) => ({nl,en,type,note});
 const voornaamwoorden = [
-  P("ik","I","onderwerp","Subject. Verb takes the stem: ik werk."),
-  P("jij / je","you (informal)","onderwerp","je is the everyday form. After the verb the -t drops: werk jij?"),
-  P("u","you (formal)","onderwerp","Use for officials, strangers, your boss. Verb takes -t: u werkt."),
-  P("hij","he","onderwerp","Verb takes -t: hij werkt."),
-  P("zij / ze","she / they","onderwerp","Same word for both — the verb tells you which."),
-  P("het","it","onderwerp","Also the article for het-woorden."),
-  P("wij / we","we","onderwerp","Verb = infinitive: wij werken."),
-  P("jullie","you (plural)","onderwerp","Verb = infinitive: jullie werken."),
-  P("mij / me","me","lijdend voorwerp","Object. Geef het aan mij."),
-  P("jou / je","you (object, informal)","lijdend voorwerp","Ik zie jou."),
-  P("hem","him","lijdend voorwerp","Ik zie hem."),
-  P("haar","her","lijdend voorwerp","Also means 'her' as possessive — same word."),
-  P("ons","us","lijdend voorwerp","Hij helpt ons."),
-  P("hen / hun / ze","them","lijdend voorwerp","ze is safest in speech and writing at A2."),
-  P("mijn","my","bezittelijk","mijn huis, mijn boeken."),
-  P("jouw / je","your (informal)","bezittelijk","je is the normal everyday form."),
-  P("uw","your (formal)","bezittelijk","Goes with u. Ik heb uw brief gekregen."),
-  P("zijn","his; its","bezittelijk","Same spelling as the verb 'to be' — context decides."),
-  P("haar","her","bezittelijk","haar tas."),
-  P("ons / onze","our","bezittelijk","ons before het-woorden, onze before de-woorden and plurals."),
-  P("hun","their","bezittelijk","hun huis."),
-  P("deze","this / these","aanwijzend","With de-woorden and plurals: deze man, deze boeken."),
-  P("dit","this","aanwijzend","With het-woorden: dit huis."),
-  P("die","that / those","aanwijzend","With de-woorden and plurals: die man."),
-  P("dat","that","aanwijzend","With het-woorden: dat huis. Also 'that' as a conjunction — verb to the end."),
-  P("zich","himself / herself / themselves","wederkerend","Hij voelt zich niet goed."),
-  P("wie","who","vraagwoord","Wie is dat?"),
-  P("wat","what","vraagwoord","Wat doe je?"),
-  P("waar","where","vraagwoord","Waar woon je?"),
-  P("wanneer","when","vraagwoord","Wanneer kom je?"),
-  P("waarom","why","vraagwoord","Answer with want (normal order) or omdat (verb to the end)."),
-  P("hoe","how","vraagwoord","Hoe gaat het?"),
-  P("welke / welk","which","vraagwoord","welke with de-woorden, welk with het-woorden."),
-  P("hoeveel","how much / how many","vraagwoord","Hoeveel kost het?"),
-  P("hoelang","how long","vraagwoord","Hoelang woon je hier al?")
+  P("ik","I","onderwerp (subject)","Subject. Verb takes the stem: ik werk."),
+  P("jij / je","you (informal)","onderwerp (subject)","je is the everyday form. After the verb the -t drops: werk jij?"),
+  P("u","you (formal)","onderwerp (subject)","Use for officials, strangers, your boss. Verb takes -t: u werkt."),
+  P("hij","he","onderwerp (subject)","Verb takes -t: hij werkt."),
+  P("zij / ze","she / they","onderwerp (subject)","Same word for both — the verb tells you which."),
+  P("het","it","onderwerp (subject)","Also the article for het-woorden."),
+  P("wij / we","we","onderwerp (subject)","Verb = infinitive: wij werken."),
+  P("jullie","you (plural)","onderwerp (subject)","Verb = infinitive: jullie werken."),
+  P("mij / me","me","lijdend voorwerp (object)","Object. Geef het aan mij."),
+  P("jou / je","you (object, informal)","lijdend voorwerp (object)","Ik zie jou."),
+  P("hem","him","lijdend voorwerp (object)","Ik zie hem."),
+  P("haar","her","lijdend voorwerp (object)","Also means 'her' as possessive — same word."),
+  P("ons","us","lijdend voorwerp (object)","Hij helpt ons."),
+  P("hen / hun / ze","them","lijdend voorwerp (object)","ze is safest in speech and writing at A2."),
+  P("mijn","my","bezittelijk (possessive)","mijn huis, mijn boeken."),
+  P("jouw / je","your (informal)","bezittelijk (possessive)","je is the normal everyday form."),
+  P("uw","your (formal)","bezittelijk (possessive)","Goes with u. Ik heb uw brief gekregen."),
+  P("zijn","his; its","bezittelijk (possessive)","Same spelling as the verb 'to be' — context decides."),
+  P("haar","her","bezittelijk (possessive)","haar tas."),
+  P("ons / onze","our","bezittelijk (possessive)","ons before het-woorden, onze before de-woorden and plurals."),
+  P("hun","their","bezittelijk (possessive)","hun huis."),
+  P("deze","this / these","aanwijzend (demonstrative)","With de-woorden and plurals: deze man, deze boeken."),
+  P("dit","this","aanwijzend (demonstrative)","With het-woorden: dit huis."),
+  P("die","that / those","aanwijzend (demonstrative)","With de-woorden and plurals: die man."),
+  P("dat","that","aanwijzend (demonstrative)","With het-woorden: dat huis. Also 'that' as a conjunction — verb to the end."),
+  P("zich","himself / herself / themselves","wederkerend (reflexive)","Hij voelt zich niet goed."),
+  P("wie","who","vraagwoord (question word)","Wie is dat?"),
+  P("wat","what","vraagwoord (question word)","Wat doe je?"),
+  P("waar","where","vraagwoord (question word)","Waar woon je?"),
+  P("wanneer","when","vraagwoord (question word)","Wanneer kom je?"),
+  P("waarom","why","vraagwoord (question word)","Answer with want (normal order) or omdat (verb to the end)."),
+  P("hoe","how","vraagwoord (question word)","Hoe gaat het?"),
+  P("welke / welk","which","vraagwoord (question word)","welke with de-woorden, welk with het-woorden."),
+  P("hoeveel","how much / how many","vraagwoord (question word)","Hoeveel kost het?"),
+  P("hoelang","how long","vraagwoord (question word)","Hoelang woon je hier al?")
 ];
 
 const Z = (nl,en,tag,note) => ({nl,en,tag,note});
 const zinnen = [
-  Z("Beste meneer/mevrouw,","Dear Sir/Madam,","aanhef","Formal, name unknown. Then use u throughout."),
-  Z("Met vriendelijke groet,","Kind regards,","afsluiting","Formal and safe everywhere. Missing this costs points."),
-  Z("Groetjes,","Cheers, / Best,","afsluiting","Informal only — never with u."),
-  Z("Ik schrijf u omdat ___","I am writing to you because ___","opening","omdat → verb goes to the END of the clause."),
-  Z("Ik heb een vraag over ___","I have a question about ___","opening","Safe opener for almost any task."),
-  Z("Ik wil graag ___","I would like ___","verzoek","The workhorse. Ik wil graag verlof aanvragen."),
-  Z("Kunt u mij laten weten of ___?","Could you let me know whether ___?","verzoek","Formal closing request. Pairs with u."),
-  Z("Is dat mogelijk?","Is that possible?","verzoek","Three words, always works."),
-  Z("Alvast bedankt.","Thanks in advance.","afsluiting","One line before the groet."),
-  Z("Ik kan niet komen, want ___","I can't come, because ___","reden","want keeps NORMAL word order. Use this when rushing."),
-  Z("Ik kan niet komen, omdat ik ___ ben.","I can't come, because I am ___","reden","omdat sends the verb to the end. ...omdat ik ziek ben."),
-  Z("Ik wil graag verlof aanvragen.","I would like to request leave.","verlof","The opener for any leave request."),
-  Z("Ik wil graag vrij nemen op ___.","I'd like to take ___ off.","verlof","Fill the slot with a date."),
-  Z("Ik wil graag een week vrij, van ___ tot ___.","I'd like a week off, from ___ to ___.","verlof","van … tot … for date ranges."),
-  Z("Ik ga op vakantie naar ___.","I'm going on holiday to ___.","verlof","The reason line."),
-  Z("Ik ben ziek.","I am ill.","ziekmelden","Two words. Start here."),
-  Z("Ik voel me niet goed.","I don't feel well.","ziekmelden","Reflexive: voel me."),
-  Z("Ik heb koorts.","I have a fever.","ziekmelden","Swap in hoofdpijn / buikpijn / griep."),
-  Z("Ik kan vandaag niet werken.","I can't work today.","ziekmelden","The core sentence of a sick note."),
-  Z("Ik ben naar de dokter geweest.","I have been to the doctor.","ziekmelden","Perfectum with ZIJN, participle at the end."),
-  Z("Ik hoop dat ik morgen weer beter ben.","I hope I'll be better tomorrow.","ziekmelden","dat → verb to the end: ...beter ben."),
-  Z("Ik wil graag een afspraak maken.","I would like to make an appointment.","afspraak","Doctor, gemeente, dentist — same sentence."),
-  Z("Ik wil graag mijn afspraak verzetten.","I'd like to move my appointment.","afspraak","verzetten = move it. afzeggen = cancel it."),
-  Z("Kan het ook op ___?","Could it also be on ___?","afspraak","Offering an alternative — worth a point."),
-  Z("Past het u op ___ om ___ uur?","Does ___ at ___ suit you?","afspraak","Formal, with u."),
-  Z("In mijn vrije tijd ___","In my free time ___","hobby","INVERSION: verb before ik. In mijn vrije tijd speel ik voetbal."),
-  Z("Mijn hobby is ___.","My hobby is ___.","hobby","Simplest possible opener for vrij schrijven."),
-  Z("Ik vind ___ leuk.","I like ___.","hobby","vinden + leuk. Ik vind koken leuk."),
-  Z("Ik lees graag boeken.","I like reading books.","hobby","graag comes AFTER the verb. Never 'ik graag lees'."),
-  Z("Ik sport twee keer per week.","I do sport twice a week.","hobby","Frequency: ___ keer per week."),
-  Z("Ik doe dat al ___ jaar.","I've been doing that for ___ years.","hobby","Extends a hobby answer to the required 3+ sentences."),
-  Z("Ik vind het ontspannend.","I find it relaxing.","hobby","Swap: gezellig / gezond / leuk."),
-  Z("Bedankt voor de uitnodiging!","Thanks for the invitation!","uitnodiging","Always sentence one of an invitation reply."),
-  Z("Ik kom graag.","I'd love to come.","uitnodiging","Accepting, two words."),
-  Z("Ik kan er helaas niet bij zijn.","Unfortunately I can't be there.","uitnodiging","Declining, politely."),
-  Z("Kan ik iets meenemen?","Can I bring anything?","uitnodiging","Earns an extra sentence for free."),
-  Z("Ik heb een probleem met ___.","I have a problem with ___.","klacht","Opens any complaint task."),
-  Z("De ___ is kapot.","The ___ is broken.","klacht","Heating, shower, light, washing machine."),
-  Z("Kunt u dat repareren?","Could you repair that?","klacht","The request line of a complaint."),
-  Z("Er is veel lawaai 's nachts.","There is a lot of noise at night.","klacht","Er is / er zijn = there is / there are."),
-  Z("Ik heb ___ bij u gekocht.","I bought ___ from you.","klacht","Perfectum — participle at the very end."),
-  Z("Ik wil mijn geld terug.","I want my money back.","klacht","Blunt and correct."),
-  Z("Ik woon in ___ met ___.","I live in ___ with ___.","zelf","Opener for any 'about yourself' task."),
-  Z("Ik werk als ___.","I work as a ___.","zelf","als + job, no article. Ik werk als kok."),
-  Z("Ik leer Nederlands, want ___","I'm learning Dutch, because ___","zelf","want = normal word order."),
-  Z("'s Ochtends ga ik naar ___.","In the morning I go to ___.","zelf","INVERSION: 's Ochtends GA IK. Not 'ik ga'.")
+  Z("Beste meneer/mevrouw,","Dear Sir/Madam,","aanhef — opening line","Formal, name unknown. Then use u throughout."),
+  Z("Met vriendelijke groet,","Kind regards,","afsluiting — sign-off","Formal and safe everywhere. Missing this costs points."),
+  Z("Groetjes,","Cheers, / Best,","afsluiting — sign-off","Informal only — never with u."),
+  Z("Ik schrijf u omdat ___","I am writing to you because ___","opening line","omdat → verb goes to the END of the clause."),
+  Z("Ik heb een vraag over ___","I have a question about ___","opening line","Safe opener for almost any task."),
+  Z("Ik wil graag ___","I would like ___","verzoek — request","The workhorse. Ik wil graag verlof aanvragen."),
+  Z("Kunt u mij laten weten of ___?","Could you let me know whether ___?","verzoek — request","Formal closing request. Pairs with u."),
+  Z("Is dat mogelijk?","Is that possible?","verzoek — request","Three words, always works."),
+  Z("Alvast bedankt.","Thanks in advance.","afsluiting — sign-off","One line before the groet."),
+  Z("Ik kan niet komen, want ___","I can't come, because ___","reden — giving a reason","want keeps NORMAL word order. Use this when rushing."),
+  Z("Ik kan niet komen, omdat ik ___ ben.","I can't come, because I am ___","reden — giving a reason","omdat sends the verb to the end. ...omdat ik ziek ben."),
+  Z("Ik wil graag verlof aanvragen.","I would like to request leave.","verlof — requesting leave","The opener for any leave request."),
+  Z("Ik wil graag vrij nemen op ___.","I'd like to take ___ off.","verlof — requesting leave","Fill the slot with a date."),
+  Z("Ik wil graag een week vrij, van ___ tot ___.","I'd like a week off, from ___ to ___.","verlof — requesting leave","van … tot … for date ranges."),
+  Z("Ik ga op vakantie naar ___.","I'm going on holiday to ___.","verlof — requesting leave","The reason line."),
+  Z("Ik ben ziek.","I am ill.","ziekmelden — calling in sick","Two words. Start here."),
+  Z("Ik voel me niet goed.","I don't feel well.","ziekmelden — calling in sick","Reflexive: voel me."),
+  Z("Ik heb koorts.","I have a fever.","ziekmelden — calling in sick","Swap in hoofdpijn / buikpijn / griep."),
+  Z("Ik kan vandaag niet werken.","I can't work today.","ziekmelden — calling in sick","The core sentence of a sick note."),
+  Z("Ik ben naar de dokter geweest.","I have been to the doctor.","ziekmelden — calling in sick","Perfectum with ZIJN, participle at the end."),
+  Z("Ik hoop dat ik morgen weer beter ben.","I hope I'll be better tomorrow.","ziekmelden — calling in sick","dat → verb to the end: ...beter ben."),
+  Z("Ik wil graag een afspraak maken.","I would like to make an appointment.","afspraak — appointment","Doctor, gemeente, dentist — same sentence."),
+  Z("Ik wil graag mijn afspraak verzetten.","I'd like to move my appointment.","afspraak — appointment","verzetten = move it. afzeggen = cancel it."),
+  Z("Kan het ook op ___?","Could it also be on ___?","afspraak — appointment","Offering an alternative — worth a point."),
+  Z("Past het u op ___ om ___ uur?","Does ___ at ___ suit you?","afspraak — appointment","Formal, with u."),
+  Z("In mijn vrije tijd ___","In my free time ___","hobby — free time","INVERSION: verb before ik. In mijn vrije tijd speel ik voetbal."),
+  Z("Mijn hobby is ___.","My hobby is ___.","hobby — free time","Simplest possible opener for vrij schrijven."),
+  Z("Ik vind ___ leuk.","I like ___.","hobby — free time","vinden + leuk. Ik vind koken leuk."),
+  Z("Ik lees graag boeken.","I like reading books.","hobby — free time","graag comes AFTER the verb. Never 'ik graag lees'."),
+  Z("Ik sport twee keer per week.","I do sport twice a week.","hobby — free time","Frequency: ___ keer per week."),
+  Z("Ik doe dat al ___ jaar.","I've been doing that for ___ years.","hobby — free time","Extends a hobby answer to the required 3+ sentences."),
+  Z("Ik vind het ontspannend.","I find it relaxing.","hobby — free time","Swap: gezellig / gezond / leuk."),
+  Z("Bedankt voor de uitnodiging!","Thanks for the invitation!","uitnodiging — invitation","Always sentence one of an invitation reply."),
+  Z("Ik kom graag.","I'd love to come.","uitnodiging — invitation","Accepting, two words."),
+  Z("Ik kan er helaas niet bij zijn.","Unfortunately I can't be there.","uitnodiging — invitation","Declining, politely."),
+  Z("Kan ik iets meenemen?","Can I bring anything?","uitnodiging — invitation","Earns an extra sentence for free."),
+  Z("Ik heb een probleem met ___.","I have a problem with ___.","klacht — complaint","Opens any complaint task."),
+  Z("De ___ is kapot.","The ___ is broken.","klacht — complaint","Heating, shower, light, washing machine."),
+  Z("Kunt u dat repareren?","Could you repair that?","klacht — complaint","The request line of a complaint."),
+  Z("Er is veel lawaai 's nachts.","There is a lot of noise at night.","klacht — complaint","Er is / er zijn = there is / there are."),
+  Z("Ik heb ___ bij u gekocht.","I bought ___ from you.","klacht — complaint","Perfectum — participle at the very end."),
+  Z("Ik wil mijn geld terug.","I want my money back.","klacht — complaint","Blunt and correct."),
+  Z("Ik woon in ___ met ___.","I live in ___ with ___.","about yourself","Opener for any 'about yourself' task."),
+  Z("Ik werk als ___.","I work as a ___.","about yourself","als + job, no article. Ik werk als kok."),
+  Z("Ik leer Nederlands, want ___","I'm learning Dutch, because ___","about yourself","want = normal word order."),
+  Z("'s Ochtends ga ik naar ___.","In the morning I go to ___.","about yourself","INVERSION: 's Ochtends GA IK. Not 'ik ga'.")
 ];
 
 const DECKS = [
-  {id:"ww",  name:"Werkwoorden", sub:"verbs",      cards:werkwoorden,     kind:"v"},
-  {id:"bnw", name:"Bijv. nw.",   sub:"adjectives", cards:bijvoeglijk,     kind:"a"},
-  {id:"vnw", name:"Voornaamw.",  sub:"pronouns",   cards:voornaamwoorden, kind:"p"},
-  {id:"zin", name:"Zinnen",      sub:"phrases",    cards:zinnen,          kind:"z"}
+  {id:"ww",  name:"Verbs",      sub:"werkwoord",             cards:werkwoorden,     kind:"v"},
+  {id:"bnw", name:"Adjectives", sub:"bijvoeglijk naamwoord", cards:bijvoeglijk,     kind:"a"},
+  {id:"vnw", name:"Pronouns",   sub:"voornaamwoord",         cards:voornaamwoorden, kind:"p"},
+  {id:"zin", name:"Phrases",    sub:"zin",                   cards:zinnen,          kind:"z"}
 ];
 
 /* ══ state ══════════════════════════════════════════════════════ */
@@ -588,13 +588,13 @@ function detailHTML(d, c){
   if(d.kind === "v"){
     rows.push(["ik", c.ik], ["hij / zij / u", c.hij], ["perfectum", c.perf]);
   } else if(d.kind === "a"){
-    if(c.opp) rows.push(["tegenovergestelde", c.opp]);
+    if(c.opp) rows.push(["opposite", c.opp]);
   } else if(d.kind === "p"){
-    rows.push(["soort", c.type]);
-    if(c.note) rows.push(["let op", c.note]);
+    rows.push(["type", c.type]);
+    if(c.note) rows.push(["note", c.note]);
   } else {
-    rows.push(["gebruik", c.tag]);
-    if(c.note) rows.push(["let op", c.note]);
+    rows.push(["used for", c.tag]);
+    if(c.note) rows.push(["note", c.note]);
   }
   if(!rows.length) return "";
   return '<dl class="detail">' + rows.map(([k,v]) =>
@@ -620,9 +620,9 @@ function renderProgress(){
   const got = d.cards.reduce((s,_,i)=> s + box(d,i), 0);
   const pct = total ? Math.round(got/total*100) : 0;
   el("#progBar").style.width = pct + "%";
-  el("#progLbl").textContent = pct + "% beheerst";
-  el("#queueLbl").textContent = mode==="list" ? d.cards.length + " kaarten" : queue.length + " te gaan";
-  el("#tally").innerHTML = '<b>' + sess.right + ' goed</b> · <i>' + sess.wrong + ' fout</i>';
+  el("#progLbl").textContent = pct + "% mastered";
+  el("#queueLbl").textContent = mode==="list" ? d.cards.length + " cards" : queue.length + " to go";
+  el("#tally").innerHTML = '<b>' + sess.right + ' right</b> · <i>' + sess.wrong + ' wrong</i>';
 }
 
 function render(){
@@ -633,28 +633,28 @@ function render(){
   if(current === null){
     const pct = Math.round(d.cards.reduce((s,_,i)=>s+box(d,i),0) / (d.cards.length*5) * 100);
     main.innerHTML =
-      '<div class="done"><h2>Klaar met deze ronde.</h2>' +
-      '<div class="score">' + sess.right + ' goed · ' + sess.wrong + ' fout · ' + pct + '% beheerst</div>' +
-      '<button class="btn flip" id="againBtn" style="flex:0 0 auto;padding:12px 26px">Nog een ronde</button></div>';
+      '<div class="done"><h2>Round complete.</h2>' +
+      '<div class="score">' + sess.right + ' right · ' + sess.wrong + ' wrong · ' + pct + '% mastered</div>' +
+      '<button class="btn flip" id="againBtn" style="flex:0 0 auto;padding:12px 26px">Another round</button></div>';
     el("#againBtn").onclick = buildQueue;
     return;
   }
 
   const c = d.cards[current], f = faces(d, c), b = box(d, current);
-  const dots = '<div class="boxdots" title="Leitner-vakje ' + b + ' van 5">' +
+  const dots = '<div class="boxdots" title="Leitner box ' + b + ' of 5">' +
     [1,2,3,4,5].map(n => '<span class="' + (n<=b ? "on" : "") + '"></span>').join("") + '</div>';
   const head = '<div class="card-hd"><span class="chips"><span class="chip">' + esc(d.sub) + '</span>' +
-    (d.kind==="v" && c.irr ? '<span class="chip irr">onregelmatig</span>' : '') +
+    (d.kind==="v" && c.irr ? '<span class="chip irr">irregular</span>' : '') +
     '</span>' + dots + '</div>';
 
   if(mode === "type"){
     main.innerHTML = '<div class="card">' + head +
       '<div class="card-bd">' +
-      '<p class="prompt-label">Schrijf het in het Nederlands</p>' +
+      '<p class="prompt-label">Write it in Dutch</p>' +
       '<p class="' + sizeClass(f.en) + '">' + esc(f.en) + '</p>' +
       '<div class="rule"></div>' +
       '<div class="typebox">' +
-        '<input id="ans" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="typ hier…">' +
+        '<input id="ans" lang="nl" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="type here…">' +
         '<div class="verdict" id="verdict"></div>' +
       '</div>' +
       (checked ? detailHTML(d, c) : "") +
@@ -663,8 +663,8 @@ function render(){
     const inp = el("#ans");
     inp.focus();
     el("#acts").innerHTML = checked
-      ? '<button class="btn again" data-g="0">Nog eens <kbd>1</kbd></button><button class="btn known" data-g="1">Gewust <kbd>2</kbd></button>'
-      : '<button class="btn flip" id="checkBtn">Controleer <kbd>enter</kbd></button>';
+      ? '<button class="btn again" data-g="0">Again <kbd>1</kbd></button><button class="btn known" data-g="1">Got it <kbd>2</kbd></button>'
+      : '<button class="btn flip" id="checkBtn">Check <kbd>enter</kbd></button>';
     if(!checked){ el("#checkBtn").onclick = check; inp.onkeydown = e => { if(e.key === "Enter") check(); }; }
     else { main.querySelectorAll("[data-g]").forEach(b2 => b2.onclick = () => grade(b2.dataset.g === "1")); }
     return;
@@ -674,14 +674,14 @@ function render(){
   const back  = dir === "nl-en" ? f.en : f.nl;
   main.innerHTML = '<div class="card">' + head +
     '<div class="card-bd">' +
-    '<p class="prompt-label">' + (dir==="nl-en" ? "Nederlands" : "Engels") + '</p>' +
-    '<p class="' + sizeClass(front) + '">' + esc(front) + '</p>' +
-    (revealed ? '<div class="rule"></div><p class="gloss">' + esc(back) + '</p>' + detailHTML(d, c) : '') +
+    '<p class="prompt-label">' + (dir==="nl-en" ? "Dutch" : "English") + '</p>' +
+    '<p class="' + sizeClass(front) + '"' + (dir==="nl-en" ? ' lang="nl"' : '') + '>' + esc(front) + '</p>' +
+    (revealed ? '<div class="rule"></div><p class="gloss"' + (dir==="en-nl" ? ' lang="nl"' : '') + '>' + esc(back) + '</p>' + detailHTML(d, c) : '') +
     '</div></div>' +
     '<div class="acts" id="acts"></div>';
   el("#acts").innerHTML = revealed
-    ? '<button class="btn again" data-g="0">Nog eens <kbd>1</kbd></button><button class="btn known" data-g="1">Gewust <kbd>2</kbd></button>'
-    : '<button class="btn flip" id="flipBtn">Draai om <kbd>spatie</kbd></button>';
+    ? '<button class="btn again" data-g="0">Again <kbd>1</kbd></button><button class="btn known" data-g="1">Got it <kbd>2</kbd></button>'
+    : '<button class="btn flip" id="flipBtn">Reveal <kbd>space</kbd></button>';
   if(revealed) main.querySelectorAll("[data-g]").forEach(b2 => b2.onclick = () => grade(b2.dataset.g === "1"));
   else el("#flipBtn").onclick = () => { revealed = true; render(); };
 }
@@ -704,17 +704,17 @@ function check(){
   inp.value = given; inp.disabled = true;
   inp.className = ok ? "ok" : "no";
   el("#verdict").innerHTML = ok
-    ? '<span class="is">Goed.</span>'
-    : '<span class="was">' + esc(given || "(leeg)") + '</span> → <span class="is">' + esc(c.nl) + '</span>';
-  if(!ok) el("#verdict").innerHTML += ' <span style="color:var(--muted)">— let op de spelling, die telt mee.</span>';
+    ? '<span class="is">Correct.</span>'
+    : '<span class="was">' + esc(given || "(blank)") + '</span> → <span class="is">' + esc(c.nl) + '</span>';
+  if(!ok) el("#verdict").innerHTML += ' <span style="color:var(--muted)">— spelling counts in the exam.</span>';
 }
 
 function renderList(){
   const d = DECKS[deckIx];
   const cols = d.kind === "v"
-    ? ["Nederlands","Engels","ik","perfectum","vak"]
-    : d.kind === "a" ? ["Nederlands","Engels","tegenovergestelde","vak"]
-    : ["Nederlands","Engels","let op","vak"];
+    ? ["Dutch","English","ik","perfectum","box"]
+    : d.kind === "a" ? ["Dutch","English","opposite","box"]
+    : ["Dutch","English","note","box"];
   const rows = d.cards.map((c,i) => {
     const b = box(d,i);
     const bx = '<td class="bx">' + b + '/5</td>';
@@ -737,9 +737,9 @@ function setMode(m){
   el("#mList").setAttribute("aria-pressed", m==="list");
   el("#dirSeg").style.visibility = (m === "flip") ? "visible" : "hidden";
   el("#footNote").textContent = m === "type"
-    ? "Enter = controleer · 1 = nog eens · 2 = gewust"
-    : m === "list" ? "Hele deck — vak = Leitner-positie, ● = onregelmatig"
-    : "Spatie = omdraaien · 1 = nog eens · 2 = gewust";
+    ? "Enter = check · 1 = again · 2 = got it"
+    : m === "list" ? "Whole deck — box = Leitner position, ● = irregular verb"
+    : "Space = flip · 1 = again · 2 = got it";
   if(m === "list"){ renderRail(); renderProgress(); renderList(); }
   else buildQueue();
 }
@@ -760,7 +760,7 @@ el("#themeBtn").onclick = () => {
 };
 
 el("#resetBtn").onclick = () => {
-  if(!confirm("Alle voortgang wissen? Dit kan niet ongedaan worden gemaakt.")) return;
+  if(!confirm("Reset all progress? This cannot be undone.")) return;
   store = {}; save(); buildQueue();
 };
 

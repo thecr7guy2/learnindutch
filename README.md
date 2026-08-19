@@ -38,8 +38,8 @@ Phrases to memorize: [`schrijven/zinnen.md`](schrijven/zinnen.md).
 **Kaartenbak** — the flashcard drill, for the bus and the ten spare minutes.
 A single self-contained HTML file, no build step: open [`app/index.html`](app/index.html),
 or `cd app && python3 -m http.server 8080` to use it on your phone.
-Four decks (werkwoorden, bijvoeglijke naamwoorden, voornaamwoorden, zinnen),
-Leitner boxes, and a **type mode** — because spelling is marked and recognising a
+Four decks (verbs, adjectives, pronouns, phrases), Leitner boxes, English
+interface with Dutch content, and a **type mode** — because spelling is marked and recognising a
 word is not the same as being able to write it. See [`app/README.md`](app/README.md).
 
 ```

@@ -30,10 +30,10 @@ A local server is also the more reliable option generally: some browsers restric
 
 | deck | cards | what's on the back |
 |---|---|---|
-| **Werkwoorden** | 72 | `ik` form, `hij` form, **perfectum with the right auxiliary**, irregular flag |
-| **Bijvoeglijke naamwoorden** | 66 | meaning + the opposite, so they're learned in pairs |
-| **Voornaamwoorden** | 35 | type (onderwerp / bezittelijk / vraagwoord …) + the trap that goes with it |
-| **Zinnen** | 46 | what the phrase is for, and the word-order warning attached to it |
+| **Verbs** (`werkwoord`) | 72 | `ik` form, `hij` form, **perfectum with the right auxiliary**, irregular flag |
+| **Adjectives** (`bijvoeglijk naamwoord`) | 66 | meaning + the opposite, so they're learned in pairs |
+| **Pronouns** (`voornaamwoord`) | 35 | type (onderwerp / bezittelijk / vraagwoord …) + the trap that goes with it |
+| **Phrases** (`zin`) | 46 | what the phrase is for, and the word-order warning attached to it |
 
 Verb data is aimed at the writing exam specifically: `beginnen → is begonnen`,
 `betalen → heeft betaald` (no `ge-`), `invullen → heeft ingevuld`. The `zijn`
@@ -41,18 +41,23 @@ verbs and the separables are where A2 writing actually loses points.
 
 ## The three modes
 
-- **Kijken** — flip. Toggle NL→EN or EN→NL.
-- **Schrijven** — you type the Dutch. **Use this one.** The exam is handwritten
-  and spelling is marked, so recognising a word is worth much less than being
-  able to produce it. Wrong answers show what you typed against what it should be.
-- **Lijst** — the whole deck as a table, sorted for scanning. For the night before.
+- **Flip** — toggle NL→EN or EN→NL.
+- **Type** — you type the Dutch. **Use this one.** The exam is handwritten and
+  spelling is marked, so recognising a word is worth much less than being able to
+  produce it. Wrong answers show what you typed against what it should be.
+- **List** — the whole deck as a table, sorted for scanning. For the night before.
+
+The interface is in English on purpose: the Dutch is the material you're working
+on, not the furniture around it. The only Dutch left in the chrome is the
+grammatical vocabulary that's worth knowing — `werkwoord`, `perfectum`,
+`bezittelijk`, `aanhef` — and each of those is glossed where it appears.
 
 ## How the scheduling works
 
 Leitner boxes, 1 to 5.
 
-- **Gewust** → the card moves up a box.
-- **Nog eens** → back to box 1, and it comes round again four cards later in the
+- **Got it** → the card moves up a box.
+- **Again** → back to box 1, and it comes round again four cards later in the
   same session.
 - A round is built lowest-box-first and shuffled within each box, so the cards
   you keep failing come up most.
@@ -60,17 +65,17 @@ Leitner boxes, 1 to 5.
   max`), not a percentage of cards seen.
 
 Progress is stored in `localStorage` under `kaartenbak.v1` — per browser, per
-device. It does not sync, and clearing site data clears it. *Voortgang wissen* in
-the footer resets it deliberately.
+device. It does not sync, and clearing site data clears it. *Reset progress* in
+the footer clears it deliberately.
 
 ## Keyboard
 
 | key | does |
 |---|---|
 | `space` | flip the card |
-| `1` | nog eens |
-| `2` | gewust |
-| `enter` | check (in Schrijven mode) |
+| `1` | again |
+| `2` | got it |
+| `enter` | check (in Type mode) |
 
 ## Editing the cards
 
