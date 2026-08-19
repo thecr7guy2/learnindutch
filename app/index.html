@@ -1,0 +1,779 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Flashcard drills for the Dutch A2 inburgering exam: verbs with perfectum, adjectives, pronouns and exam phrases, in Leitner boxes.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#E9EAEC" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0E1116" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Kaartenbak">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='12' fill='%231B3E8C'/%3E%3Ctext x='50' y='72' font-family='Georgia,serif' font-size='62' fill='%23fff' text-anchor='middle'%3EK%3C/text%3E%3C/svg%3E">
+<title>A2 Kaartenbak</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=DM+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap">
+
+<style>
+:root{
+  --bg:#E9EAEC; --surface:#FAFAFB; --surface-2:#F1F2F4;
+  --ink:#14171D; --muted:#5C6270; --faint:#8A909D;
+  --line:#C9CCD3; --line-soft:#DDDFE4;
+  --accent:#1B3E8C; --accent-ink:#FFFFFF; --accent-soft:#DCE3F2;
+  --good:#2F6B4F; --good-soft:#DCEBE2;
+  --bad:#9B3A2E; --bad-soft:#F4DEDA;
+  --shadow:0 1px 0 rgba(20,23,29,.05), 0 12px 32px -18px rgba(20,23,29,.35);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0E1116; --surface:#171B22; --surface-2:#1D222B;
+    --ink:#E8EAEE; --muted:#939AA8; --faint:#6C7482;
+    --line:#2A303B; --line-soft:#232932;
+    --accent:#6E9BEE; --accent-ink:#0E1116; --accent-soft:#1A2740;
+    --good:#5FB287; --good-soft:#16281F;
+    --bad:#D97B6C; --bad-soft:#2E1A17;
+    --shadow:0 1px 0 rgba(0,0,0,.4), 0 12px 32px -18px rgba(0,0,0,.8);
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0E1116; --surface:#171B22; --surface-2:#1D222B;
+  --ink:#E8EAEE; --muted:#939AA8; --faint:#6C7482;
+  --line:#2A303B; --line-soft:#232932;
+  --accent:#6E9BEE; --accent-ink:#0E1116; --accent-soft:#1A2740;
+  --good:#5FB287; --good-soft:#16281F;
+  --bad:#D97B6C; --bad-soft:#2E1A17;
+  --shadow:0 1px 0 rgba(0,0,0,.4), 0 12px 32px -18px rgba(0,0,0,.8);
+}
+
+html{-webkit-text-size-adjust:100%}
+*{box-sizing:border-box}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:Archivo,"Helvetica Neue",Arial,sans-serif;
+  font-size:15px; line-height:1.5;
+  -webkit-font-smoothing:antialiased;
+}
+button{font-family:inherit;font-size:inherit;color:inherit;background:none;border:none;cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:2px}
+
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px;display:flex;flex-direction:column;min-height:100vh}
+
+/* ── masthead ─────────────────────────────── */
+.mast{display:flex;align-items:baseline;gap:14px;padding:22px 0 14px;border-bottom:1px solid var(--ink);flex-wrap:wrap}
+.mast h1{
+  font-family:"Instrument Serif",Georgia,serif; font-weight:400;
+  font-size:30px; line-height:1; margin:0; letter-spacing:-.01em;
+}
+.mast .sub{
+  font-family:"DM Mono",ui-monospace,monospace; font-size:10.5px;
+  text-transform:uppercase; letter-spacing:.14em; color:var(--muted);
+}
+.mast .spacer{flex:1}
+.iconbtn{
+  font-family:"DM Mono",ui-monospace,monospace;font-size:10.5px;
+  text-transform:uppercase;letter-spacing:.1em;color:var(--muted);
+  padding:5px 9px;border:1px solid var(--line);border-radius:2px;
+}
+.iconbtn:hover{color:var(--ink);border-color:var(--ink)}
+
+/* ── deck rail ────────────────────────────── */
+.rail{display:flex;border-bottom:1px solid var(--line);overflow-x:auto;scrollbar-width:none}
+.rail::-webkit-scrollbar{display:none}
+.deck{
+  flex:1 0 auto;min-width:118px;text-align:left;padding:11px 14px 10px;
+  border-right:1px solid var(--line-soft);position:relative;
+  transition:background .12s;
+}
+.deck:last-child{border-right:none}
+.deck:hover{background:var(--surface-2)}
+.deck .nm{display:block;font-weight:600;font-size:13.5px;letter-spacing:-.005em;white-space:nowrap}
+.deck .ct{
+  display:block;font-family:"DM Mono",ui-monospace,monospace;font-size:10.5px;
+  color:var(--faint);font-variant-numeric:tabular-nums;margin-top:2px;
+}
+.deck[aria-selected="true"]{background:var(--surface)}
+.deck[aria-selected="true"]::after{
+  content:"";position:absolute;left:0;right:0;bottom:-1px;height:2px;background:var(--accent);
+}
+.deck[aria-selected="true"] .ct{color:var(--accent)}
+
+/* ── controls strip ───────────────────────── */
+.strip{
+  display:flex;align-items:center;gap:8px;padding:10px 0;
+  border-bottom:1px solid var(--line-soft);flex-wrap:wrap;
+}
+.seg{display:flex;border:1px solid var(--line);border-radius:2px;overflow:hidden}
+.seg button{
+  font-family:"DM Mono",ui-monospace,monospace;font-size:10.5px;
+  text-transform:uppercase;letter-spacing:.1em;color:var(--muted);
+  padding:6px 11px;border-right:1px solid var(--line);white-space:nowrap;
+}
+.seg button:last-child{border-right:none}
+.seg button:hover{color:var(--ink)}
+.seg button[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink)}
+.strip .spacer{flex:1;min-width:8px}
+.tally{
+  font-family:"DM Mono",ui-monospace,monospace;font-size:11px;
+  color:var(--faint);font-variant-numeric:tabular-nums;white-space:nowrap;
+}
+.tally b{color:var(--good);font-weight:500}
+.tally i{color:var(--bad);font-style:normal;font-weight:500}
+
+/* ── the card ─────────────────────────────── */
+main{flex:1;display:flex;flex-direction:column;padding:22px 0}
+.card{
+  flex:1;min-height:330px;background:var(--surface);border:1px solid var(--line);
+  border-radius:3px;box-shadow:var(--shadow);position:relative;
+  display:flex;flex-direction:column;overflow:hidden;
+}
+.card-hd{
+  display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;
+  padding:11px 18px;border-bottom:1px solid var(--line-soft);
+  font-family:"DM Mono",ui-monospace,monospace;font-size:10px;
+  text-transform:uppercase;letter-spacing:.13em;color:var(--faint);
+}
+.chips{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);border-radius:2px;padding:2px 7px;color:var(--muted);
+}
+.chip.irr{border-color:var(--bad);color:var(--bad);background:var(--bad-soft)}
+.boxdots{display:flex;gap:3px;align-items:center}
+.boxdots span{width:6px;height:6px;border-radius:50%;border:1px solid var(--line);display:block}
+.boxdots span.on{background:var(--accent);border-color:var(--accent)}
+
+.card-bd{
+  flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;
+  gap:16px;padding:28px 22px;text-align:center;
+}
+.prompt-label{
+  font-family:"DM Mono",ui-monospace,monospace;font-size:10px;text-transform:uppercase;
+  letter-spacing:.13em;color:var(--faint);
+}
+.term{
+  font-family:"Instrument Serif",Georgia,serif;font-weight:400;line-height:1.02;
+  letter-spacing:-.02em;margin:0;text-wrap:balance;
+  font-size:clamp(2.6rem,9vw,6.4rem);
+}
+.term.long{font-size:clamp(1.5rem,4.4vw,2.9rem);line-height:1.16}
+.term.mid{font-size:clamp(2rem,6vw,4.2rem)}
+.term em{font-style:italic;color:var(--accent)}
+.gloss{font-size:clamp(1.05rem,2.6vw,1.5rem);font-weight:500;margin:0;text-wrap:balance}
+.hint{color:var(--muted);font-size:13.5px;max-width:44ch;margin:0;text-wrap:balance}
+
+.rule{width:44px;height:1px;background:var(--line);flex:none}
+
+/* conjugation / detail table */
+.detail{
+  width:100%;max-width:560px;border-top:1px solid var(--line-soft);
+  display:grid;grid-template-columns:auto 1fr;
+}
+.detail dt,.detail dd{
+  padding:7px 12px;border-bottom:1px solid var(--line-soft);text-align:left;
+  font-size:13.5px;
+}
+.detail dt{
+  font-family:"DM Mono",ui-monospace,monospace;font-size:9.5px;text-transform:uppercase;
+  letter-spacing:.12em;color:var(--faint);border-right:1px solid var(--line-soft);
+  white-space:nowrap;padding-top:9px;
+}
+.detail dd{margin:0;font-weight:500}
+
+/* type mode */
+.typebox{width:100%;max-width:440px;display:flex;flex-direction:column;gap:9px}
+.typebox input{
+  font-family:"Instrument Serif",Georgia,serif;font-size:clamp(1.5rem,4vw,2.1rem);
+  text-align:center;padding:11px 14px;width:100%;
+  background:var(--surface-2);color:var(--ink);
+  border:1px solid var(--line);border-bottom:2px solid var(--accent);border-radius:2px 2px 0 0;
+}
+.typebox input::placeholder{color:var(--faint);font-style:italic}
+.typebox input:focus{outline:none;background:var(--surface)}
+.typebox input.ok{border-bottom-color:var(--good);background:var(--good-soft)}
+.typebox input.no{border-bottom-color:var(--bad);background:var(--bad-soft)}
+.verdict{font-size:13.5px;min-height:20px;text-wrap:balance}
+.verdict .was{color:var(--bad)}
+.verdict .is{font-weight:600;color:var(--good)}
+
+/* ── actions ──────────────────────────────── */
+.acts{display:flex;gap:10px;padding:14px 0 6px}
+.btn{
+  flex:1;padding:13px 16px;border:1px solid var(--ink);border-radius:2px;
+  font-weight:600;font-size:14.5px;letter-spacing:-.005em;
+  display:flex;align-items:center;justify-content:center;gap:9px;
+  transition:transform .08s, background .12s;
+}
+.btn:active{transform:translateY(1px)}
+.btn kbd{
+  font-family:"DM Mono",ui-monospace,monospace;font-size:10px;font-weight:400;
+  border:1px solid currentColor;border-radius:2px;padding:1px 4px;opacity:.5;
+}
+.btn.flip{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.btn.again{background:var(--bad-soft);color:var(--bad);border-color:var(--bad)}
+.btn.known{background:var(--good-soft);color:var(--good);border-color:var(--good)}
+.btn.ghost{background:transparent;border-color:var(--line);color:var(--muted);flex:0 0 auto}
+.btn.ghost:hover{border-color:var(--ink);color:var(--ink)}
+
+/* ── progress ─────────────────────────────── */
+.prog{padding:10px 0 26px;display:flex;align-items:center;gap:12px;border-top:1px solid var(--line-soft)}
+.bar{flex:1;height:5px;background:var(--surface-2);border:1px solid var(--line-soft);border-radius:2px;overflow:hidden;display:flex}
+.bar i{display:block;height:100%;background:var(--accent);transition:width .35s cubic-bezier(.2,.7,.3,1)}
+.prog .lbl{
+  font-family:"DM Mono",ui-monospace,monospace;font-size:10.5px;color:var(--faint);
+  text-transform:uppercase;letter-spacing:.11em;font-variant-numeric:tabular-nums;white-space:nowrap;
+}
+
+/* ── list view ────────────────────────────── */
+.listwrap{flex:1;overflow-x:auto;border:1px solid var(--line);border-radius:3px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th{
+  font-family:"DM Mono",ui-monospace,monospace;font-size:9.5px;text-transform:uppercase;
+  letter-spacing:.12em;color:var(--faint);text-align:left;font-weight:400;
+  padding:9px 12px;border-bottom:1px solid var(--ink);position:sticky;top:0;background:var(--surface);
+}
+td{padding:8px 12px;border-bottom:1px solid var(--line-soft);vertical-align:top}
+tbody tr:hover{background:var(--surface-2)}
+td.nl{font-family:"Instrument Serif",Georgia,serif;font-size:18px;white-space:nowrap}
+td.ex{color:var(--muted);font-size:12.5px}
+td.bx{font-family:"DM Mono",ui-monospace,monospace;font-variant-numeric:tabular-nums;color:var(--faint);text-align:right;white-space:nowrap}
+
+/* ── done panel ───────────────────────────── */
+.done{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;text-align:center;padding:40px 20px}
+.done h2{font-family:"Instrument Serif",Georgia,serif;font-weight:400;font-size:clamp(2rem,6vw,3.4rem);margin:0;line-height:1.05}
+.done .score{font-family:"DM Mono",ui-monospace,monospace;font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
+
+/* ── footer ───────────────────────────────── */
+footer{
+  border-top:1px solid var(--line);padding:14px 0 28px;
+  font-family:"DM Mono",ui-monospace,monospace;font-size:10.5px;
+  color:var(--faint);text-transform:uppercase;letter-spacing:.1em;
+  display:flex;gap:16px;flex-wrap:wrap;align-items:center;
+}
+footer .spacer{flex:1}
+footer button{color:var(--faint);text-decoration:underline;text-underline-offset:3px;font:inherit}
+footer button:hover{color:var(--bad)}
+
+@media (max-width:620px){
+  .mast{padding:16px 0 12px}
+  .mast h1{font-size:24px}
+  .deck{min-width:96px;padding:9px 11px}
+  .deck .nm{font-size:12px}
+  .card{min-height:280px}
+  .acts{gap:8px}
+  .btn{padding:14px 10px;font-size:13.5px}
+  .btn kbd{display:none}
+  .detail{grid-template-columns:1fr}
+  .detail dt{border-right:none;border-bottom:none;padding-bottom:0}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <header class="mast">
+    <h1>Kaartenbak</h1>
+    <span class="sub">Inburgering&nbsp;A2</span>
+    <span class="spacer"></span>
+    <button class="iconbtn" id="themeBtn" title="Licht / donker">◐&nbsp;Thema</button>
+  </header>
+
+  <nav class="rail" id="rail" role="tablist" aria-label="Decks"></nav>
+
+  <div class="strip">
+    <div class="seg" role="group" aria-label="Modus">
+      <button id="mFlip" aria-pressed="true">Kijken</button>
+      <button id="mType" aria-pressed="false">Schrijven</button>
+      <button id="mList" aria-pressed="false">Lijst</button>
+    </div>
+    <div class="seg" role="group" aria-label="Richting" id="dirSeg">
+      <button id="dNlEn" aria-pressed="true">NL&nbsp;→&nbsp;EN</button>
+      <button id="dEnNl" aria-pressed="false">EN&nbsp;→&nbsp;NL</button>
+    </div>
+    <span class="spacer"></span>
+    <span class="tally" id="tally"></span>
+  </div>
+
+  <main id="main"></main>
+
+  <div class="prog">
+    <span class="lbl" id="progLbl">—</span>
+    <div class="bar"><i id="progBar" style="width:0%"></i></div>
+    <span class="lbl" id="queueLbl">—</span>
+  </div>
+
+  <footer>
+    <span id="footNote">Spatie&nbsp;=&nbsp;omdraaien · 1&nbsp;=&nbsp;nog&nbsp;eens · 2&nbsp;=&nbsp;gewust</span>
+    <span class="spacer"></span>
+    <button id="resetBtn">Voortgang wissen</button>
+  </footer>
+</div>
+
+<script>
+/* ══ data ═══════════════════════════════════════════════════════ */
+const V = (nl,en,ik,hij,perf,irr) => ({nl,en,ik,hij,perf,irr:!!irr});
+const werkwoorden = [
+  V("zijn","to be","ik ben","hij is","is geweest",1),
+  V("hebben","to have","ik heb","hij heeft","heeft gehad",1),
+  V("gaan","to go","ik ga","hij gaat","is gegaan",1),
+  V("komen","to come","ik kom","hij komt","is gekomen",1),
+  V("doen","to do","ik doe","hij doet","heeft gedaan",1),
+  V("kunnen","can, to be able","ik kan","hij kan","heeft gekund",1),
+  V("moeten","must, to have to","ik moet","hij moet","heeft gemoeten",1),
+  V("willen","to want","ik wil","hij wil","heeft gewild",1),
+  V("mogen","may, to be allowed","ik mag","hij mag","heeft gemogen",1),
+  V("maken","to make","ik maak","hij maakt","heeft gemaakt"),
+  V("werken","to work","ik werk","hij werkt","heeft gewerkt"),
+  V("wonen","to live, reside","ik woon","hij woont","heeft gewoond"),
+  V("spreken","to speak","ik spreek","hij spreekt","heeft gesproken",1),
+  V("praten","to talk","ik praat","hij praat","heeft gepraat"),
+  V("zeggen","to say","ik zeg","hij zegt","heeft gezegd",1),
+  V("vragen","to ask","ik vraag","hij vraagt","heeft gevraagd"),
+  V("vertellen","to tell","ik vertel","hij vertelt","heeft verteld"),
+  V("schrijven","to write","ik schrijf","hij schrijft","heeft geschreven",1),
+  V("lezen","to read","ik lees","hij leest","heeft gelezen",1),
+  V("kijken","to look, watch","ik kijk","hij kijkt","heeft gekeken",1),
+  V("zien","to see","ik zie","hij ziet","heeft gezien",1),
+  V("horen","to hear","ik hoor","hij hoort","heeft gehoord"),
+  V("luisteren","to listen","ik luister","hij luistert","heeft geluisterd"),
+  V("eten","to eat","ik eet","hij eet","heeft gegeten",1),
+  V("drinken","to drink","ik drink","hij drinkt","heeft gedronken",1),
+  V("koken","to cook","ik kook","hij kookt","heeft gekookt"),
+  V("slapen","to sleep","ik slaap","hij slaapt","heeft geslapen",1),
+  V("staan","to stand","ik sta","hij staat","heeft gestaan",1),
+  V("zitten","to sit","ik zit","hij zit","heeft gezeten",1),
+  V("liggen","to lie, be located","ik lig","hij ligt","heeft gelegen",1),
+  V("lopen","to walk","ik loop","hij loopt","heeft gelopen",1),
+  V("fietsen","to cycle","ik fiets","hij fietst","heeft gefietst"),
+  V("rijden","to drive, ride","ik rijd","hij rijdt","heeft gereden",1),
+  V("kopen","to buy","ik koop","hij koopt","heeft gekocht",1),
+  V("betalen","to pay","ik betaal","hij betaalt","heeft betaald",1),
+  V("verkopen","to sell","ik verkoop","hij verkoopt","heeft verkocht",1),
+  V("geven","to give","ik geef","hij geeft","heeft gegeven",1),
+  V("krijgen","to get, receive","ik krijg","hij krijgt","heeft gekregen",1),
+  V("nemen","to take","ik neem","hij neemt","heeft genomen",1),
+  V("brengen","to bring","ik breng","hij brengt","heeft gebracht",1),
+  V("halen","to fetch, collect","ik haal","hij haalt","heeft gehaald"),
+  V("zoeken","to look for","ik zoek","hij zoekt","heeft gezocht",1),
+  V("vinden","to find; to think","ik vind","hij vindt","heeft gevonden",1),
+  V("weten","to know (a fact)","ik weet","hij weet","heeft geweten",1),
+  V("kennen","to know (a person)","ik ken","hij kent","heeft gekend"),
+  V("denken","to think","ik denk","hij denkt","heeft gedacht",1),
+  V("begrijpen","to understand","ik begrijp","hij begrijpt","heeft begrepen",1),
+  V("leren","to learn, teach","ik leer","hij leert","heeft geleerd"),
+  V("studeren","to study","ik studeer","hij studeert","heeft gestudeerd"),
+  V("helpen","to help","ik help","hij helpt","heeft geholpen",1),
+  V("bellen","to call, phone","ik bel","hij belt","heeft gebeld"),
+  V("sturen","to send","ik stuur","hij stuurt","heeft gestuurd"),
+  V("beginnen","to begin","ik begin","hij begint","is begonnen",1),
+  V("stoppen","to stop","ik stop","hij stopt","is gestopt"),
+  V("wachten","to wait","ik wacht","hij wacht","heeft gewacht"),
+  V("blijven","to stay","ik blijf","hij blijft","is gebleven",1),
+  V("worden","to become","ik word","hij wordt","is geworden",1),
+  V("voelen","to feel","ik voel","hij voelt","heeft gevoeld"),
+  V("spelen","to play","ik speel","hij speelt","heeft gespeeld"),
+  V("wassen","to wash","ik was","hij wast","heeft gewassen",1),
+  V("gebruiken","to use","ik gebruik","hij gebruikt","heeft gebruikt",1),
+  V("proberen","to try","ik probeer","hij probeert","heeft geprobeerd"),
+  V("vergeten","to forget","ik vergeet","hij vergeet","is vergeten",1),
+  V("verhuizen","to move house","ik verhuis","hij verhuist","is verhuisd"),
+  V("vertrekken","to depart","ik vertrek","hij vertrekt","is vertrokken",1),
+  V("invullen","to fill in","ik vul in","hij vult in","heeft ingevuld",1),
+  V("aanvragen","to apply for, request","ik vraag aan","hij vraagt aan","heeft aangevraagd",1),
+  V("opbellen","to phone up","ik bel op","hij belt op","heeft opgebeld",1),
+  V("meenemen","to bring along","ik neem mee","hij neemt mee","heeft meegenomen",1),
+  V("afzeggen","to cancel","ik zeg af","hij zegt af","heeft afgezegd",1),
+  V("schoonmaken","to clean","ik maak schoon","hij maakt schoon","heeft schoongemaakt",1)
+];
+
+const A = (nl,en,opp) => ({nl,en,opp});
+const bijvoeglijk = [
+  A("groot","big","klein"), A("klein","small","groot"),
+  A("oud","old","nieuw / jong"), A("nieuw","new","oud"), A("jong","young","oud"),
+  A("goed","good","slecht"), A("slecht","bad","goed"),
+  A("mooi","beautiful","lelijk"), A("lelijk","ugly","mooi"),
+  A("duur","expensive","goedkoop"), A("goedkoop","cheap","duur"),
+  A("snel","fast","langzaam"), A("langzaam","slow","snel"),
+  A("warm","warm","koud"), A("koud","cold","warm"),
+  A("lang","long, tall","kort"), A("kort","short","lang"),
+  A("hoog","high","laag"), A("laag","low","hoog"),
+  A("druk","busy","rustig"), A("rustig","quiet, calm","druk"),
+  A("moeilijk","difficult","makkelijk"), A("makkelijk","easy","moeilijk"),
+  A("blij","happy, glad","verdrietig"), A("verdrietig","sad","blij"),
+  A("ziek","ill","gezond"), A("gezond","healthy","ziek"),
+  A("moe","tired","uitgerust"),
+  A("leuk","nice, fun","stom / saai"),
+  A("saai","boring","leuk / interessant"),
+  A("interessant","interesting","saai"),
+  A("gezellig","cosy, sociable","— (no English equivalent)"),
+  A("vriendelijk","friendly","onvriendelijk"),
+  A("aardig","kind, nice (of people)","onaardig"),
+  A("lief","sweet, dear","stout"),
+  A("boos","angry","blij"),
+  A("bang","afraid","dapper"),
+  A("vol","full","leeg"), A("leeg","empty","vol"),
+  A("vies","dirty","schoon"), A("schoon","clean","vies"),
+  A("nat","wet","droog"), A("droog","dry","nat"),
+  A("licht","light (weight/colour)","zwaar / donker"),
+  A("donker","dark","licht"), A("zwaar","heavy","licht"),
+  A("dik","thick, fat","dun"), A("dun","thin","dik"),
+  A("ver","far","dichtbij"), A("dichtbij","nearby","ver"),
+  A("vroeg","early","laat"), A("laat","late","vroeg"),
+  A("open","open","dicht"), A("dicht","closed","open"),
+  A("sterk","strong","zwak"), A("zwak","weak","sterk"),
+  A("belangrijk","important","onbelangrijk"),
+  A("gevaarlijk","dangerous","veilig"), A("veilig","safe","gevaarlijk"),
+  A("lekker","tasty, pleasant","vies"),
+  A("vervelend","annoying","fijn"), A("fijn","nice, pleasant","vervelend"),
+  A("klaar","ready, finished","bezig"),
+  A("kapot","broken","heel"),
+  A("gratis","free (no cost)","—"),
+  A("ontspannend","relaxing","stressvol"),
+  A("gelukkig","happy, fortunate","ongelukkig"),
+  A("netjes","neat, tidy","rommelig")
+];
+
+const P = (nl,en,type,note) => ({nl,en,type,note});
+const voornaamwoorden = [
+  P("ik","I","onderwerp","Subject. Verb takes the stem: ik werk."),
+  P("jij / je","you (informal)","onderwerp","je is the everyday form. After the verb the -t drops: werk jij?"),
+  P("u","you (formal)","onderwerp","Use for officials, strangers, your boss. Verb takes -t: u werkt."),
+  P("hij","he","onderwerp","Verb takes -t: hij werkt."),
+  P("zij / ze","she / they","onderwerp","Same word for both — the verb tells you which."),
+  P("het","it","onderwerp","Also the article for het-woorden."),
+  P("wij / we","we","onderwerp","Verb = infinitive: wij werken."),
+  P("jullie","you (plural)","onderwerp","Verb = infinitive: jullie werken."),
+  P("mij / me","me","lijdend voorwerp","Object. Geef het aan mij."),
+  P("jou / je","you (object, informal)","lijdend voorwerp","Ik zie jou."),
+  P("hem","him","lijdend voorwerp","Ik zie hem."),
+  P("haar","her","lijdend voorwerp","Also means 'her' as possessive — same word."),
+  P("ons","us","lijdend voorwerp","Hij helpt ons."),
+  P("hen / hun / ze","them","lijdend voorwerp","ze is safest in speech and writing at A2."),
+  P("mijn","my","bezittelijk","mijn huis, mijn boeken."),
+  P("jouw / je","your (informal)","bezittelijk","je is the normal everyday form."),
+  P("uw","your (formal)","bezittelijk","Goes with u. Ik heb uw brief gekregen."),
+  P("zijn","his; its","bezittelijk","Same spelling as the verb 'to be' — context decides."),
+  P("haar","her","bezittelijk","haar tas."),
+  P("ons / onze","our","bezittelijk","ons before het-woorden, onze before de-woorden and plurals."),
+  P("hun","their","bezittelijk","hun huis."),
+  P("deze","this / these","aanwijzend","With de-woorden and plurals: deze man, deze boeken."),
+  P("dit","this","aanwijzend","With het-woorden: dit huis."),
+  P("die","that / those","aanwijzend","With de-woorden and plurals: die man."),
+  P("dat","that","aanwijzend","With het-woorden: dat huis. Also 'that' as a conjunction — verb to the end."),
+  P("zich","himself / herself / themselves","wederkerend","Hij voelt zich niet goed."),
+  P("wie","who","vraagwoord","Wie is dat?"),
+  P("wat","what","vraagwoord","Wat doe je?"),
+  P("waar","where","vraagwoord","Waar woon je?"),
+  P("wanneer","when","vraagwoord","Wanneer kom je?"),
+  P("waarom","why","vraagwoord","Answer with want (normal order) or omdat (verb to the end)."),
+  P("hoe","how","vraagwoord","Hoe gaat het?"),
+  P("welke / welk","which","vraagwoord","welke with de-woorden, welk with het-woorden."),
+  P("hoeveel","how much / how many","vraagwoord","Hoeveel kost het?"),
+  P("hoelang","how long","vraagwoord","Hoelang woon je hier al?")
+];
+
+const Z = (nl,en,tag,note) => ({nl,en,tag,note});
+const zinnen = [
+  Z("Beste meneer/mevrouw,","Dear Sir/Madam,","aanhef","Formal, name unknown. Then use u throughout."),
+  Z("Met vriendelijke groet,","Kind regards,","afsluiting","Formal and safe everywhere. Missing this costs points."),
+  Z("Groetjes,","Cheers, / Best,","afsluiting","Informal only — never with u."),
+  Z("Ik schrijf u omdat ___","I am writing to you because ___","opening","omdat → verb goes to the END of the clause."),
+  Z("Ik heb een vraag over ___","I have a question about ___","opening","Safe opener for almost any task."),
+  Z("Ik wil graag ___","I would like ___","verzoek","The workhorse. Ik wil graag verlof aanvragen."),
+  Z("Kunt u mij laten weten of ___?","Could you let me know whether ___?","verzoek","Formal closing request. Pairs with u."),
+  Z("Is dat mogelijk?","Is that possible?","verzoek","Three words, always works."),
+  Z("Alvast bedankt.","Thanks in advance.","afsluiting","One line before the groet."),
+  Z("Ik kan niet komen, want ___","I can't come, because ___","reden","want keeps NORMAL word order. Use this when rushing."),
+  Z("Ik kan niet komen, omdat ik ___ ben.","I can't come, because I am ___","reden","omdat sends the verb to the end. ...omdat ik ziek ben."),
+  Z("Ik wil graag verlof aanvragen.","I would like to request leave.","verlof","The opener for any leave request."),
+  Z("Ik wil graag vrij nemen op ___.","I'd like to take ___ off.","verlof","Fill the slot with a date."),
+  Z("Ik wil graag een week vrij, van ___ tot ___.","I'd like a week off, from ___ to ___.","verlof","van … tot … for date ranges."),
+  Z("Ik ga op vakantie naar ___.","I'm going on holiday to ___.","verlof","The reason line."),
+  Z("Ik ben ziek.","I am ill.","ziekmelden","Two words. Start here."),
+  Z("Ik voel me niet goed.","I don't feel well.","ziekmelden","Reflexive: voel me."),
+  Z("Ik heb koorts.","I have a fever.","ziekmelden","Swap in hoofdpijn / buikpijn / griep."),
+  Z("Ik kan vandaag niet werken.","I can't work today.","ziekmelden","The core sentence of a sick note."),
+  Z("Ik ben naar de dokter geweest.","I have been to the doctor.","ziekmelden","Perfectum with ZIJN, participle at the end."),
+  Z("Ik hoop dat ik morgen weer beter ben.","I hope I'll be better tomorrow.","ziekmelden","dat → verb to the end: ...beter ben."),
+  Z("Ik wil graag een afspraak maken.","I would like to make an appointment.","afspraak","Doctor, gemeente, dentist — same sentence."),
+  Z("Ik wil graag mijn afspraak verzetten.","I'd like to move my appointment.","afspraak","verzetten = move it. afzeggen = cancel it."),
+  Z("Kan het ook op ___?","Could it also be on ___?","afspraak","Offering an alternative — worth a point."),
+  Z("Past het u op ___ om ___ uur?","Does ___ at ___ suit you?","afspraak","Formal, with u."),
+  Z("In mijn vrije tijd ___","In my free time ___","hobby","INVERSION: verb before ik. In mijn vrije tijd speel ik voetbal."),
+  Z("Mijn hobby is ___.","My hobby is ___.","hobby","Simplest possible opener for vrij schrijven."),
+  Z("Ik vind ___ leuk.","I like ___.","hobby","vinden + leuk. Ik vind koken leuk."),
+  Z("Ik lees graag boeken.","I like reading books.","hobby","graag comes AFTER the verb. Never 'ik graag lees'."),
+  Z("Ik sport twee keer per week.","I do sport twice a week.","hobby","Frequency: ___ keer per week."),
+  Z("Ik doe dat al ___ jaar.","I've been doing that for ___ years.","hobby","Extends a hobby answer to the required 3+ sentences."),
+  Z("Ik vind het ontspannend.","I find it relaxing.","hobby","Swap: gezellig / gezond / leuk."),
+  Z("Bedankt voor de uitnodiging!","Thanks for the invitation!","uitnodiging","Always sentence one of an invitation reply."),
+  Z("Ik kom graag.","I'd love to come.","uitnodiging","Accepting, two words."),
+  Z("Ik kan er helaas niet bij zijn.","Unfortunately I can't be there.","uitnodiging","Declining, politely."),
+  Z("Kan ik iets meenemen?","Can I bring anything?","uitnodiging","Earns an extra sentence for free."),
+  Z("Ik heb een probleem met ___.","I have a problem with ___.","klacht","Opens any complaint task."),
+  Z("De ___ is kapot.","The ___ is broken.","klacht","Heating, shower, light, washing machine."),
+  Z("Kunt u dat repareren?","Could you repair that?","klacht","The request line of a complaint."),
+  Z("Er is veel lawaai 's nachts.","There is a lot of noise at night.","klacht","Er is / er zijn = there is / there are."),
+  Z("Ik heb ___ bij u gekocht.","I bought ___ from you.","klacht","Perfectum — participle at the very end."),
+  Z("Ik wil mijn geld terug.","I want my money back.","klacht","Blunt and correct."),
+  Z("Ik woon in ___ met ___.","I live in ___ with ___.","zelf","Opener for any 'about yourself' task."),
+  Z("Ik werk als ___.","I work as a ___.","zelf","als + job, no article. Ik werk als kok."),
+  Z("Ik leer Nederlands, want ___","I'm learning Dutch, because ___","zelf","want = normal word order."),
+  Z("'s Ochtends ga ik naar ___.","In the morning I go to ___.","zelf","INVERSION: 's Ochtends GA IK. Not 'ik ga'.")
+];
+
+const DECKS = [
+  {id:"ww",  name:"Werkwoorden", sub:"verbs",      cards:werkwoorden,     kind:"v"},
+  {id:"bnw", name:"Bijv. nw.",   sub:"adjectives", cards:bijvoeglijk,     kind:"a"},
+  {id:"vnw", name:"Voornaamw.",  sub:"pronouns",   cards:voornaamwoorden, kind:"p"},
+  {id:"zin", name:"Zinnen",      sub:"phrases",    cards:zinnen,          kind:"z"}
+];
+
+/* ══ state ══════════════════════════════════════════════════════ */
+const KEY = "kaartenbak.v1";
+let store = {};
+try{ store = JSON.parse(localStorage.getItem(KEY)) || {}; }catch(e){ store = {}; }
+const save = () => { try{ localStorage.setItem(KEY, JSON.stringify(store)); }catch(e){} };
+
+let deckIx = 0, mode = "flip", dir = "nl-en";
+let queue = [], current = null, revealed = false, checked = false;
+let sess = {right:0, wrong:0};
+
+const cid = (d,i) => d.id + ":" + i;
+const box = (d,i) => store[cid(d,i)] || 0;
+const setBox = (d,i,b) => { store[cid(d,i)] = Math.max(0, Math.min(5, b)); save(); };
+
+const el = s => document.querySelector(s);
+const main = el("#main");
+
+/* ══ queue ══════════════════════════════════════════════════════ */
+function buildQueue(){
+  const d = DECKS[deckIx];
+  const items = d.cards.map((c,i)=>({i, b:box(d,i)}));
+  const groups = [[],[],[],[],[],[]];
+  items.forEach(o => groups[o.b].push(o.i));
+  groups.forEach(g => { for(let k=g.length-1;k>0;k--){ const j=(Math.random()*(k+1))|0; [g[k],g[j]]=[g[j],g[k]]; } });
+  queue = [].concat(...groups);
+  sess = {right:0, wrong:0};
+  next();
+}
+function next(){
+  revealed = false; checked = false;
+  current = queue.length ? queue[0] : null;
+  render();
+}
+function grade(ok){
+  const d = DECKS[deckIx], i = current;
+  if(i === null) return;
+  if(ok){ setBox(d,i, box(d,i)+1); sess.right++; queue.shift(); }
+  else  { setBox(d,i, 1); sess.wrong++; queue.shift(); queue.splice(Math.min(4, queue.length), 0, i); }
+  next();
+}
+
+/* ══ card content ═══════════════════════════════════════════════ */
+function faces(d, c){
+  if(d.kind === "v")  return {nl:c.nl, en:c.en};
+  if(d.kind === "a")  return {nl:c.nl, en:c.en};
+  if(d.kind === "p")  return {nl:c.nl, en:c.en};
+  return {nl:c.nl, en:c.en};
+}
+function sizeClass(t){
+  const n = t.length;
+  if(n > 34) return "term long";
+  if(n > 15) return "term mid";
+  return "term";
+}
+function detailHTML(d, c){
+  const rows = [];
+  if(d.kind === "v"){
+    rows.push(["ik", c.ik], ["hij / zij / u", c.hij], ["perfectum", c.perf]);
+  } else if(d.kind === "a"){
+    if(c.opp) rows.push(["tegenovergestelde", c.opp]);
+  } else if(d.kind === "p"){
+    rows.push(["soort", c.type]);
+    if(c.note) rows.push(["let op", c.note]);
+  } else {
+    rows.push(["gebruik", c.tag]);
+    if(c.note) rows.push(["let op", c.note]);
+  }
+  if(!rows.length) return "";
+  return '<dl class="detail">' + rows.map(([k,v]) =>
+    '<dt>'+esc(k)+'</dt><dd>'+esc(v)+'</dd>').join("") + '</dl>';
+}
+const esc = s => String(s).replace(/[&<>"]/g, m => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[m]));
+
+/* ══ render ═════════════════════════════════════════════════════ */
+function renderRail(){
+  el("#rail").innerHTML = DECKS.map((d,ix) => {
+    const mastered = d.cards.filter((_,i)=>box(d,i)>=5).length;
+    return '<button class="deck" role="tab" aria-selected="'+(ix===deckIx)+'" data-ix="'+ix+'">' +
+      '<span class="nm">'+esc(d.name)+'</span>' +
+      '<span class="ct">'+mastered+' / '+d.cards.length+'</span></button>';
+  }).join("");
+  el("#rail").querySelectorAll(".deck").forEach(b =>
+    b.onclick = () => { deckIx = +b.dataset.ix; if(mode==="list") renderList(); else buildQueue(); renderRail(); });
+}
+
+function renderProgress(){
+  const d = DECKS[deckIx];
+  const total = d.cards.length * 5;
+  const got = d.cards.reduce((s,_,i)=> s + box(d,i), 0);
+  const pct = total ? Math.round(got/total*100) : 0;
+  el("#progBar").style.width = pct + "%";
+  el("#progLbl").textContent = pct + "% beheerst";
+  el("#queueLbl").textContent = mode==="list" ? d.cards.length + " kaarten" : queue.length + " te gaan";
+  el("#tally").innerHTML = '<b>' + sess.right + ' goed</b> · <i>' + sess.wrong + ' fout</i>';
+}
+
+function render(){
+  renderRail(); renderProgress();
+  if(mode === "list") return renderList();
+  const d = DECKS[deckIx];
+
+  if(current === null){
+    const pct = Math.round(d.cards.reduce((s,_,i)=>s+box(d,i),0) / (d.cards.length*5) * 100);
+    main.innerHTML =
+      '<div class="done"><h2>Klaar met deze ronde.</h2>' +
+      '<div class="score">' + sess.right + ' goed · ' + sess.wrong + ' fout · ' + pct + '% beheerst</div>' +
+      '<button class="btn flip" id="againBtn" style="flex:0 0 auto;padding:12px 26px">Nog een ronde</button></div>';
+    el("#againBtn").onclick = buildQueue;
+    return;
+  }
+
+  const c = d.cards[current], f = faces(d, c), b = box(d, current);
+  const dots = '<div class="boxdots" title="Leitner-vakje ' + b + ' van 5">' +
+    [1,2,3,4,5].map(n => '<span class="' + (n<=b ? "on" : "") + '"></span>').join("") + '</div>';
+  const head = '<div class="card-hd"><span class="chips"><span class="chip">' + esc(d.sub) + '</span>' +
+    (d.kind==="v" && c.irr ? '<span class="chip irr">onregelmatig</span>' : '') +
+    '</span>' + dots + '</div>';
+
+  if(mode === "type"){
+    main.innerHTML = '<div class="card">' + head +
+      '<div class="card-bd">' +
+      '<p class="prompt-label">Schrijf het in het Nederlands</p>' +
+      '<p class="' + sizeClass(f.en) + '">' + esc(f.en) + '</p>' +
+      '<div class="rule"></div>' +
+      '<div class="typebox">' +
+        '<input id="ans" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="typ hier…">' +
+        '<div class="verdict" id="verdict"></div>' +
+      '</div>' +
+      (checked ? detailHTML(d, c) : "") +
+      '</div></div>' +
+      '<div class="acts" id="acts"></div>';
+    const inp = el("#ans");
+    inp.focus();
+    el("#acts").innerHTML = checked
+      ? '<button class="btn again" data-g="0">Nog eens <kbd>1</kbd></button><button class="btn known" data-g="1">Gewust <kbd>2</kbd></button>'
+      : '<button class="btn flip" id="checkBtn">Controleer <kbd>enter</kbd></button>';
+    if(!checked){ el("#checkBtn").onclick = check; inp.onkeydown = e => { if(e.key === "Enter") check(); }; }
+    else { main.querySelectorAll("[data-g]").forEach(b2 => b2.onclick = () => grade(b2.dataset.g === "1")); }
+    return;
+  }
+
+  const front = dir === "nl-en" ? f.nl : f.en;
+  const back  = dir === "nl-en" ? f.en : f.nl;
+  main.innerHTML = '<div class="card">' + head +
+    '<div class="card-bd">' +
+    '<p class="prompt-label">' + (dir==="nl-en" ? "Nederlands" : "Engels") + '</p>' +
+    '<p class="' + sizeClass(front) + '">' + esc(front) + '</p>' +
+    (revealed ? '<div class="rule"></div><p class="gloss">' + esc(back) + '</p>' + detailHTML(d, c) : '') +
+    '</div></div>' +
+    '<div class="acts" id="acts"></div>';
+  el("#acts").innerHTML = revealed
+    ? '<button class="btn again" data-g="0">Nog eens <kbd>1</kbd></button><button class="btn known" data-g="1">Gewust <kbd>2</kbd></button>'
+    : '<button class="btn flip" id="flipBtn">Draai om <kbd>spatie</kbd></button>';
+  if(revealed) main.querySelectorAll("[data-g]").forEach(b2 => b2.onclick = () => grade(b2.dataset.g === "1"));
+  else el("#flipBtn").onclick = () => { revealed = true; render(); };
+}
+
+function norm(s){
+  return String(s).toLowerCase()
+    .replace(/_+/g, " ")
+    .replace(/[.,!?;:]/g, "")
+    .replace(/\s+/g, " ").trim()
+    .replace(/^(de|het|een) /, "");
+}
+function check(){
+  const d = DECKS[deckIx], c = d.cards[current];
+  const given = el("#ans").value;
+  const accepted = c.nl.split(/\s*\/\s*/).map(norm);
+  const ok = accepted.includes(norm(given)) || norm(given) === norm(c.nl);
+  checked = true;
+  render();
+  const inp = el("#ans");
+  inp.value = given; inp.disabled = true;
+  inp.className = ok ? "ok" : "no";
+  el("#verdict").innerHTML = ok
+    ? '<span class="is">Goed.</span>'
+    : '<span class="was">' + esc(given || "(leeg)") + '</span> → <span class="is">' + esc(c.nl) + '</span>';
+  if(!ok) el("#verdict").innerHTML += ' <span style="color:var(--muted)">— let op de spelling, die telt mee.</span>';
+}
+
+function renderList(){
+  const d = DECKS[deckIx];
+  const cols = d.kind === "v"
+    ? ["Nederlands","Engels","ik","perfectum","vak"]
+    : d.kind === "a" ? ["Nederlands","Engels","tegenovergestelde","vak"]
+    : ["Nederlands","Engels","let op","vak"];
+  const rows = d.cards.map((c,i) => {
+    const b = box(d,i);
+    const bx = '<td class="bx">' + b + '/5</td>';
+    if(d.kind === "v") return '<tr><td class="nl">' + esc(c.nl) + (c.irr?' <span style="color:var(--bad);font-size:11px">●</span>':'') +
+      '</td><td>' + esc(c.en) + '</td><td class="ex">' + esc(c.ik) + '</td><td class="ex">' + esc(c.perf) + '</td>' + bx + '</tr>';
+    if(d.kind === "a") return '<tr><td class="nl">' + esc(c.nl) + '</td><td>' + esc(c.en) +
+      '</td><td class="ex">' + esc(c.opp || "—") + '</td>' + bx + '</tr>';
+    return '<tr><td class="nl">' + esc(c.nl) + '</td><td>' + esc(c.en) +
+      '</td><td class="ex">' + esc(c.note || c.type || c.tag || "—") + '</td>' + bx + '</tr>';
+  }).join("");
+  main.innerHTML = '<div class="listwrap"><table><thead><tr>' +
+    cols.map(h => '<th>' + esc(h) + '</th>').join("") + '</tr></thead><tbody>' + rows + '</tbody></table></div>';
+}
+
+/* ══ chrome ═════════════════════════════════════════════════════ */
+function setMode(m){
+  mode = m;
+  el("#mFlip").setAttribute("aria-pressed", m==="flip");
+  el("#mType").setAttribute("aria-pressed", m==="type");
+  el("#mList").setAttribute("aria-pressed", m==="list");
+  el("#dirSeg").style.visibility = (m === "flip") ? "visible" : "hidden";
+  el("#footNote").textContent = m === "type"
+    ? "Enter = controleer · 1 = nog eens · 2 = gewust"
+    : m === "list" ? "Hele deck — vak = Leitner-positie, ● = onregelmatig"
+    : "Spatie = omdraaien · 1 = nog eens · 2 = gewust";
+  if(m === "list"){ renderRail(); renderProgress(); renderList(); }
+  else buildQueue();
+}
+el("#mFlip").onclick = () => setMode("flip");
+el("#mType").onclick = () => setMode("type");
+el("#mList").onclick = () => setMode("list");
+el("#dNlEn").onclick = () => { dir="nl-en"; el("#dNlEn").setAttribute("aria-pressed",true); el("#dEnNl").setAttribute("aria-pressed",false); render(); };
+el("#dEnNl").onclick = () => { dir="en-nl"; el("#dEnNl").setAttribute("aria-pressed",true); el("#dNlEn").setAttribute("aria-pressed",false); render(); };
+
+const THEME_KEY = "kaartenbak.theme";
+try{ const t = localStorage.getItem(THEME_KEY); if(t) document.documentElement.setAttribute("data-theme", t); }catch(e){}
+el("#themeBtn").onclick = () => {
+  const cur = document.documentElement.getAttribute("data-theme");
+  const dark = cur ? cur === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+  const nextT = dark ? "light" : "dark";
+  document.documentElement.setAttribute("data-theme", nextT);
+  try{ localStorage.setItem(THEME_KEY, nextT); }catch(e){}
+};
+
+el("#resetBtn").onclick = () => {
+  if(!confirm("Alle voortgang wissen? Dit kan niet ongedaan worden gemaakt.")) return;
+  store = {}; save(); buildQueue();
+};
+
+addEventListener("keydown", e => {
+  if(mode === "list") return;
+  const typing = document.activeElement && document.activeElement.tagName === "INPUT";
+  if(e.key === " " && !typing && mode === "flip"){ e.preventDefault(); if(!revealed){ revealed = true; render(); } return; }
+  if(typing && !checked) return;
+  if(e.key === "1"){ if(revealed || checked) grade(false); }
+  if(e.key === "2"){ if(revealed || checked) grade(true); }
+});
+
+setMode("flip");
+</script>
+</body>
+</html>
