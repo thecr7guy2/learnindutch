@@ -1,7 +1,11 @@
 # 8 days to Schrijven A2
 
-**Today: Wednesday 19 August 2026. Exam: Thursday 27 August 2026.**
-Eight prep days. Format and rubric: [README.md](README.md).
+**Exam: Thursday 27 August 2026.**
+
+⚠️ **The day numbering slipped by one.** 19 Aug was setup only — no Dutch written —
+so Day 1 (MEASURE) ran on **Thu 20 Aug**. Everything below shifts one day later and
+there are **seven** prep days, not eight. Days 3–8 keep their order; the squeeze
+comes out of Day 5 or Day 7, decided once mock 2 is in. Format and rubric: [README.md](README.md).
 
 ---
 
@@ -323,8 +327,8 @@ first. Finish everything, then improve it.
 
 | day | date | tier done | mock | score /37 | self-mark gap | 🔴 patterns |
 |---|---|---|---|---|---|---|
-| 1 | Wed 19 Aug | | mock 1 | | | |
-| 2 | Thu 20 Aug | | — | | | |
+| 1 | ~~Wed 19~~ **Thu 20 Aug** | KERN | mock 1 | **16** | not measured (skipped) | **10** |
+| 2 | Fri 21 Aug | | — | | | |
 | 3 | Fri 21 Aug | | — | | | |
 | 4 | Sat 22 Aug | | — | | | |
 | 5 | Sun 23 Aug | | — | | | |

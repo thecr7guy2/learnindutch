@@ -94,9 +94,10 @@ Drill this until it's automatic. Most of the top-six losses die here.
 |---|---|
 | Exam date | Thursday 27 August 2026 |
 | Prep started | Wednesday 19 August 2026 |
-| Mocks taken | 0 |
-| Best mock | — |
-| Live error patterns | see [`../fouten/logboek.md`](../fouten/logboek.md) |
+| Mocks taken | 1 |
+| Best mock | 16/37 — [mock 1, 2026-08-20](mocks/mock-1-2026-08-20.md) |
+| Live error patterns | **10 🔴** — see [`../fouten/logboek.md`](../fouten/logboek.md) |
+| Personal revision sheet | [`spiekbriefje.md`](spiekbriefje.md) |
 
 ## Folders
 
