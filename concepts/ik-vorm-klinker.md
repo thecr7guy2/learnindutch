@@ -1,7 +1,7 @@
 ---
 name: ik-vorm-klinker
-confidence: 1
-last_tested: 2026-08-20
+confidence: 3
+last_tested: 2026-08-23
 first_met: 2026-08-20
 status: learning
 exams: [schrijven]
@@ -43,7 +43,12 @@ error on the paper (4 times)**, which makes it the cheapest thing to fix per poi
 - ❌ `Ik spel voetbel met mijn broer and zus.` (mock 1, opdracht 3)
 - ❌ `Ik spel voetball elke weekend.` (mock 1, opdracht 4)
 - ❌ `Ik spel met mijn zus and broer.` (mock 1, opdracht 4)
-- ✅ — none yet.
+- ✅ `Ik lees een boek ...` (2026-08-21 retrieval) — first correct doubled form ever
+  produced. Came immediately after being shown `lees`, so it is a copy, not yet a rule.
+- ❌ `ik mak avondeten voor mijn broer` (2026-08-21 retrieval) — *maken → maak*. Same
+  shape as `spel`, one day after the pattern was named.
+- ✅ `ik wek op zaterdag` (2026-08-21) — `r` dropped by slip, but **no over-doubling**:
+  the short-vowel negative case held.
 
 Four instances of the same verb, across three tasks, with no variation. This is a
 single wrong stored form rather than a rule being misapplied.
@@ -74,3 +79,4 @@ than computed wrong. Correcting it once will not be enough.
 | date | production result | confidence | what was thin |
 |---|---|---|---|
 | 2026-08-20 | ❌ 4/4 wrong in mock 1 | 1 | stored as `spel`, produced without hesitation |
+| 2026-08-21 | ❌ 1 of 3 (`mak` ❌, `leer` wrong verb, `wek` slip but no over-doubling); `lees` ✅ only after being shown | 1 | still stored wrong, not computed. Failed retest — confidence held at 1, clock reset. |

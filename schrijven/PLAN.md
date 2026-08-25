@@ -7,6 +7,29 @@ so Day 1 (MEASURE) ran on **Thu 20 Aug**. Everything below shifts one day later 
 there are **seven** prep days, not eight. Days 3–8 keep their order; the squeeze
 comes out of Day 5 or Day 7, decided once mock 2 is in. Format and rubric: [README.md](README.md).
 
+> ### ⚠️ Revised 2026-08-23 — the last four days are re-aimed
+>
+> **Sat 22 Aug was missed entirely (no session).** Rather than dropping a day, the
+> remaining time runs as **two sessions a day on Sun and Mon**, and days 4–7 are
+> re-cut around what the fouten log and the user actually asked for: **verb forms,
+> prepositions, word order and negation.**
+>
+> | when | was | now |
+> |---|---|---|
+> | Sun 23 · s1 | Day 5 word order | **VERB FORMS** — ik/jij/u/wij, the `-t` drop, vowel doubling (F-04), `z→s`/`v→f` (F-11), and the afsluiting spellings (F-08) |
+> | Sun 23 · s2 | — | **WORD ORDER + NEGATIE** — verb second, verb to the end, where `niet` goes (F-16, F-07) |
+> | Mon 24 · s1 | Day 6 verbs | **DE KLEINE WOORDEN** — prepositions (F-06: `aan`/`naar`/`bij`/`op`), possessives (F-13: `mij`/`mijn`, `jou`/`jouw`) and articles (F-17: `de`/`het`, `deze`/`dit`, `elke`/`elk`). Requested by name on 23 Aug; they are the entire remaining loss now that the verbs hold. |
+> | Mon 24 · s2 | Day 6 mock 2 | **MOCK 2** — unchanged, still the measurement |
+> | Tue 25 | Day 7 repair | unchanged — driven entirely by mock 2 |
+> | Wed 26 | Day 8 rehearse | unchanged — dress rehearsal, exam card, stop |
+>
+> **Day 4 (STRUCTURE / the e-mail skeleton) is not being dropped — it stops being a
+> topic and becomes the vehicle.** Every drill from here is written *inside* a
+> briefje or an e-mail with aanhef and afsluiting, so the skeleton is rehearsed
+> four more times instead of taught once. It already scored 7.5/10 on 21 Aug; what
+> is still broken inside it is spelling and word order, which is what these
+> sessions are.
+
 ---
 
 ## How to read this plan
@@ -328,11 +351,11 @@ first. Finish everything, then improve it.
 | day | date | tier done | mock | score /37 | self-mark gap | 🔴 patterns |
 |---|---|---|---|---|---|---|
 | 1 | ~~Wed 19~~ **Thu 20 Aug** | KERN | mock 1 | **16** | not measured (skipped) | **10** |
-| 2 | Fri 21 Aug | | — | | | |
-| 3 | Fri 21 Aug | | — | | | |
-| 4 | Sat 22 Aug | | — | | | |
-| 5 | Sun 23 Aug | | — | | | |
-| 6 | Mon 24 Aug | | mock 2 | | | |
+| 2 | ~~Fri 21~~ | done inside Day 1 | — | — | — | — |
+| 3 | Fri 21 Aug | **EXTRA** | — | drills: 5/7, 4.5/7, 6/10, 7.5/10 | **e-mail: +12 (high)** · wrap: −5 (low) | **16** |
+| 4 | ~~Sat 22~~ **Sun 23 Aug · s1** | **EXTRA** | — | e-mail: **8/10** | **high by 9**, located ✅ | **17** |
+| 5 | Sun 23 Aug | | mock 2 | 23.5 | not measured (unaided prod. only) | 17 |
+| 6 | Mon 24 Aug | EXTRA | mock 3, mock 4 | 22, **24 (best)** | not measured (skipped both, by request) | 23 |
 | 7 | Tue 25 Aug | | — | | | |
 | 8 | Wed 26 Aug | | rehearsal | n/a | | |
 

@@ -30,6 +30,48 @@ Marked 🔄 below wherever it applies.
 
 # 1. The skeleton — every email, every time
 
+## The two blocks, memorised whole
+
+Added 2026-08-21 on request. Roughly 40 words. Learn them as two solid lumps and
+about a third of every letter task is on the paper before you think about content.
+
+```
+FORMAL — gemeente, praktijk, bedrijf, school, no name in the task   → u
+────────────────────────────────────────────────────────────────────
+Geachte heer/mevrouw,
+Ik hoop dat het goed met u gaat.
+Ik schrijf u, want ik ___
+          ⋮        one sentence per bullet
+Alvast bedankt.
+Ik hoor graag van u.
+Met vriendelijke groet,
+<naam>
+```
+```
+INFORMAL — Anna, a colleague, a neighbour, a friend                 → je
+────────────────────────────────────────────────────────────────────
+Hoi Anna,
+Hoe gaat het met je?
+Ik schrijf je, want ik ___
+          ⋮
+Bedankt alvast!
+Groetjes,
+<naam>
+```
+
+⚠️ **The pleasantry line earns no marks — the bullets do.** It is a runway, not
+content. If time runs short, that is the line to cut. Never a bullet.
+
+⚠️ `Hoe gaat het?` is fine **in the informal block**. What failed register in
+mock 1 was `Hoi` + `je` + `Dankjewel` written to an institution, not the
+pleasantry itself. In the `u` form it is good Dutch.
+
+⚠️ **`Met vriendelijke groet,`** — four attempts across two sessions, four
+different spellings, never yet correct (`vriendlijk grot`, `vriedlijke groet`,
+`vriendlijke groet`). Write it by hand, correctly, every day until the exam. Same
+for `Groetjes,` — it takes a comma. → `../fouten/logboek.md` F-08
+
+
 ## Aanhef (opening)
 
 | register | phrase | when |

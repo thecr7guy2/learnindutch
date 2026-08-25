@@ -11,6 +11,17 @@ a healthy list has open items. Closing one is an event — log it in the journal
 
 <!-- newest first -->
 
+- 🔴 **Does a bare `Kunt u laten weten wanneer?` lose a mark?** Written in the
+  2026-08-21 e-mail and marked as understandable, but *wanneer **what**?* was never
+  settled — whether DUO docks an incomplete indirect question at A2 is unknown.
+  *(2026-08-21)*
+- 🔴 **`sinds zaterdag vorige week` or `sinds vorige week zaterdag`?** The first was
+  written and not corrected, but not confirmed either. *(2026-08-21)*
+- 🔴 **Why did `dat ... gaat` land correctly and `dat ... is kapot` not**, forty
+  minutes apart in the same session? Working explanation: the first was a memorised
+  chunk and the second was built. Needs a cold test to confirm — if true, it means
+  every memorised chunk in `zinnen.md` is hiding whether the rule inside it is
+  actually known. *(2026-08-21)*
 - 🔴 **`voor drie weken` or `drie weken lang`?** Wrote `Ik ga voor drie weken naar
   Chennai` in mock 1 and it was marked correct, but the difference between the two
   was never established. Which is the natural one for "I'm going away for three

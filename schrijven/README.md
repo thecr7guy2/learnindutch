@@ -94,9 +94,9 @@ Drill this until it's automatic. Most of the top-six losses die here.
 |---|---|
 | Exam date | Thursday 27 August 2026 |
 | Prep started | Wednesday 19 August 2026 |
-| Mocks taken | 1 |
-| Best mock | 16/37 — [mock 1, 2026-08-20](mocks/mock-1-2026-08-20.md) |
-| Live error patterns | **10 🔴** — see [`../fouten/logboek.md`](../fouten/logboek.md) |
+| Mocks taken | 4 |
+| Best mock | **24/37** — [mock 4, 2026-08-24](mocks/mock-4-2026-08-24.md) · 16 → 23.5 → 22 → 24 |
+| Live error patterns | **23 🔴** — see [`../fouten/logboek.md`](../fouten/logboek.md) |
 | Personal revision sheet | [`spiekbriefje.md`](spiekbriefje.md) |
 
 ## Folders
@@ -124,3 +124,29 @@ Things below are from practice-exam providers, not DUO directly. Check on
 - [DutchExam — DUO inburgering examen Schrijven (A2 & B1)](https://www.dutchexam.online/nl/inburgering-exam/writing)
 - [Dutch Exams — A2 inburgering examen: opbouw, aanmelden, uitslag](https://dutchexams.com/nl/guides/inburgering-a2-exam-structure-registration-results)
 - [Inburgering Coach — Schrijven exam guide](https://www.inburgering.coach/exam/schrijven/)
+
+---
+
+## Task-setting spec — added 2026-08-23
+
+**Two tasks in a row were flagged by the user as above A2, and both times the
+flag was correct.** (2026-08-21 briefje: four bullets where DUO gives three, and
+`verplaatsen` where the A2 word is `zetten`. 2026-08-23 e-mail: three bullets
+carrying five separate demands.) Noticing an over-set task is the same skill as
+reading a prompt properly, so the flag is always worth the interruption — but the
+tasks should not need flagging.
+
+**Every task written from here obeys this:**
+
+| | rule |
+|---|---|
+| bullets | **exactly 3**, and **one demand per bullet** — no `..., en waarom` or `..., en wat` riders |
+| length | briefje ≈ 3–5 sentences · e-mail ≈ 5–8 sentences. Don't set 60–80 words. |
+| vocabulary | only words already in `schrijven/zinnen.md`, the fouten log, or a previous drill. A new word in the prompt is a comprehension test, not a writing test. |
+| grammar demanded | present tense, `want`, modals. Never require perfectum or a `dat`/`omdat` clause to answer a bullet. |
+| context | must not repeat a context already used (sportschool, verhuizing, tandarts, woningcorporatie, buurvrouw/fiets, bibliotheek) |
+
+⚠️ **This spec is an estimate, not DUO's published one.** It is calibrated from
+mock 1 and the drills, because the official oefenexamens have not been
+downloaded. → `questions/open.md`, open since 2026-08-19. Downloading them
+replaces this table with the real thing.

@@ -1,7 +1,7 @@
 ---
 name: u-vs-je
-confidence: 1
-last_tested: 2026-08-20
+confidence: 3
+last_tested: 2026-08-23
 first_met: 2026-08-20
 status: learning
 exams: [schrijven]
@@ -14,8 +14,24 @@ fouten: [F-02]
 
 <!-- Rewritten from memory at each retest. Never edited — deleted and redone. -->
 
-_(not yet written from memory — first contact was mock 1, where the rule was not
-applied at all. To be written unaided at the start of the next session.)_
+**Written from memory, 2026-08-21, notes closed — their words, unedited:**
+
+> "u and je is almost the same word which is you to refer to the other person. The
+> only difference is that we use je in a informal setting and we use u in a formal
+> setting. the verb setting stays the same its just that the u is for formal and je
+> is for informal"
+
+Right about `u` = formal, `je` = informal. That half was never the problem — it was
+known before mock 1 and `Hoi` still went to a dental practice. Two things are wrong
+with it as a working rule:
+
+1. **It is a definition, not a trigger.** "Formal setting" is something you decide
+   *about* a text. It does not fire while reading a prompt with a clock running.
+   The usable version is a question with a two-second answer:
+   **is there a human name in this task?** No name → `u`. Name I know → `je`.
+   Unsure → `u`.
+2. **"the verb setting stays the same" is false** — see the section below. It is
+   the single most reliable way to write `u` and still get marked down.
 
 ## When does it apply? What triggers it?
 
@@ -28,6 +44,22 @@ Ask one question: **is there a human name in the task?**
 - Genuinely unsure → **`u`**, because it is the safer error
 
 Once chosen, it holds for the entire text. Mixing is worse than choosing wrong.
+
+## The `-t` trap — switching register changes the verb
+
+`u` always takes the `-t` form. `je` **loses** the `-t` when it comes *after* the
+verb — which is every question, and every sentence that starts with something
+other than the subject.
+
+| | to an institution | to someone I know |
+|---|---|---|
+| | `Kun**t** u ...?` | `Kun je ...?` |
+| | `Kom**t** u ...?` | `Kom je ...?` |
+| | `Hee**ft** u ...?` | `Heb je ...?` |
+| | `Ben**t** u ...?` | `Ben je ...?` |
+
+`Je komt` keeps its `-t` — but `Kom je?` drops it. The rule is about *position*,
+not about `je` itself.
 
 ## What breaks if I get it wrong
 
@@ -79,3 +111,5 @@ e-mail rather than an office, and wrote to that person.
 | date | production result | confidence | what was thin |
 |---|---|---|---|
 | 2026-08-20 | ❌ not applied at all in mock 1 | 1 | never considered; `u` absent from the whole paper |
+| 2026-08-21 | ⚠️ `Kunt u ... ?` ×2 to the practice, but prompted; then `kunt je` ❌ sixty seconds after being shown the table; then `Kun je` ✅ + `Bent u` ✅ | 2 | rule known, not producible — needed two failures and a hand-over before it came out right. Register itself is no longer absent; the `-t` is not automatic. |
+| 2026-08-21 (evening) | ✅ **`u` held through a whole e-mail, no slip** — `Geachte heer/mevrouw`, `Ik schrijf u`, `Alstublieft`, `Kunt u` ×2, `Met vriendelijke groet`. ❌ `Kunt je` again in the cold wrap production | 2 | the note is now split in two: **register ~3** (produced unaided across a full text, the thing that failed completely in mock 1), **the `-t` drop ~1** (`Kunt je` twice today against `Kun je` once). Held at 2 by the weaker half. |
