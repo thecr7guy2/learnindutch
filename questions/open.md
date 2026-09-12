@@ -42,6 +42,11 @@ a healthy list has open items. Closing one is an event — log it in the journal
 - 🔴 **What are you allowed to bring into the exam room?** Pen? Water? → check
   before day 8 *(2026-08-19)*
 
+- 🔴 **KNM: 40 vragen in 45 minuten, of 45 vragen in 40 minuten?** Sources
+  disagree and the DUO oefenen page gives no figures at all. The pass mark moves
+  with it (28 vs 27). Doesn't change what to study, but it changes pacing on the
+  day. → read it off the screen in the official oefenexamen *(2026-09-12)*
+
 ---
 
 ## Closed
@@ -49,4 +54,12 @@ a healthy list has open items. Closing one is an event — log it in the journal
 <!-- Keep these. "I wondered X for five days, then Y resolved it" is worth more
      than the answer alone. -->
 
-_(empty)_
+- 🟢 **"What do you mean by *product* here?"** — asked while being told the
+  Dutch waste streams sort by **verpakking**, not by material. The word
+  *verpakking* had been used three times before this question came, which means
+  the rule was being applied without the key term being defined. **Resolved same
+  session:** a verpakking is what is left over once the contents are used up —
+  the test is *"did I throw this away because it is empty?"* Empty → glasbak /
+  PMD / papier. Broken or worn out → restafval / milieustraat / textielbak.
+  Applied correctly to the next item with no help. *(asked and closed
+  2026-09-12)*

@@ -695,3 +695,131 @@ pair (`of`/`van`), one recurring infinitive frame (`houden van`), and one
 negation slot that has been wrong in this exact shape since the diagnostic mock.
 Tomorrow's de kleine woorden session should open with `van` vs `of`, not just the
 planned article/preposition set.
+
+---
+
+## KNM — where the intuition about how the Netherlands works is wrong
+
+Different in kind from everything above. These are not production errors; there
+is nothing to drill in a sentence. They are **wrong models of how something
+works here**, which is the only part of KNM worth logging (the rest is
+flashcards). Exam: 13 October 2026.
+
+### F-26 — assumes a big Dutch celebration comes with a legal day off
+
+**Category:** KNM · omgangsvormen, waarden en normen
+**Pattern:** the size of a celebration is used as evidence that it is an
+official feestdag. If a day is clearly a national event, the answer chosen is
+whichever option gives time off — and when the "officiële vrije dag" option is
+eliminated, the *half*-day-off option gets chosen instead rather than "gewone
+werkdag."
+**Trigger:** any KNM stem containing a **date + the word werken or vrij**:
+*"moet u die dag werken?"*, *"u wilt vrij op ___"*, *"is dit een officiële
+feestdag?"*
+**First seen:** 2026-09-12, KNM diagnostic feestdagen, vraag 5 — 5 december,
+werken in een winkel: answered A (officiële vrije dag), then C (vrij na 12.00)
+on a second attempt with A removed. Correct: **B, een gewone werkdag.**
+**Times seen:** ▮▮ (2 — same question, two attempts)
+**Clean mocks since last occurrence:** 0
+**Cost:** one question each, on a stem type that recurs. 28/40 to pass leaves 12
+mistakes; this pattern can take several of them.
+**What I believed:** not that 5 december is a feestdag — the second attempt
+rules that out — but that **a day this big cannot be an ordinary working day.**
+**The counter-evidence I already had:** Suikerfeest, same test, answered
+correctly (vraag 7: ask your employer in good time). So the correct model is
+available for a non-Dutch holiday and not applied to a Dutch one.
+**The fix I'm drilling:** recite the official list, then treat everything else
+as a working day regardless of size. Sinterklaas (5 dec), Dodenherdenking
+(4 mei), Oudejaarsdag (31 dec), carnaval, Prinsjesdag, Sint-Maarten: **werkdag.**
+See [[feestdagen-en-vrije-dagen]].
+**Status:** 🔴
+
+### F-27 — sorts waste by material, not by whether it was packaging
+
+**Category:** KNM · wonen / afval
+**Pattern:** "glas" and "plastic" are read as **materials**, so anything made of
+glass goes to the glasbak and anything made of plastic goes in the PMD. The
+Dutch streams are defined by **verpakking** — a bottle and a jar are packaging
+glass; a drinking glass, a mirror, a window and a plastic garden chair are not.
+One wrong criterion, so it produces a different wrong answer every time it
+fires — it will never look like the same mistake twice.
+**Trigger:** any **material word** in the stem — *glas, plastic, metaal* — or a
+"waar hoort dit?" / "wat hoort niet in ___?" stem. Ask one question before
+answering: **was dit een verpakking?**
+**First seen:** 2026-09-12, KNM afval diagnostic, vraag 6 — *"wat hoort niet in
+de glasbak?"* answered **een leeg jampotje** (a jar is the definition of
+verpakkingsglas). Correct: **een kapot drinkglas.**
+**Times seen:** ▮▮▮ (3) — same test, vraag 7: PMD read as *"Plastic, melk en
+drinken"* rather than **Plastic, Metaal, Drankpakken**, i.e. the stream taken as
+"plastic things" instead of "plastic packaging." Third time in the closing
+production, same session: **een leeg tomatenblikje → groene bak**. Metal
+packaging not recognised as PMD at all — the stream is not installed."
+**Clean mocks since last occurrence:** 0
+**Cost:** high for one belief. Waste was **6 of 40 questions** on the real
+oefentoets used for register today — ~15% of the paper against a 12-mistake
+budget.
+**What I believed:** that the bins are named after what things are made of.
+**The fix I'm drilling:** `verpakking?` before every sorting answer. Glasbak =
+**flessen en potten**, nothing else. PMD = **P**lastic, **M**etaal,
+**D**rankpakken — all three meaning *verpakkingen*. A plastic chair, a pan, a
+mirror and a drinking glass are all **restafval of milieustraat**.
+See [[afval-scheiden]].
+**Status:** 🔴
+
+### F-28 — assumes no boete when the waste itself is in the right stream
+
+**Category:** KNM · wonen / handhaving
+**Pattern:** the question "can I be fined?" gets answered by checking whether
+the **rubbish** is correct. If it is the right waste in your own container, the
+answer chosen is "niets" — but Dutch enforcement is about the **street and the
+time**, not only the contents. A correct container out on the wrong day, out too
+early, or left out too long is an obstruction and is fineable.
+**Trigger:** a **day, time or place** word in the stem — *op een andere dag, te
+vroeg, alvast, ernaast, volgende week* — combined with *boete / wat kan er
+gebeuren?* Ask: **juiste plek, juist moment?**
+**First seen:** 2026-09-12, KNM afval diagnostic, vraag 11 — container out on a
+non-collection day, answered **"Niets"**. Correct: **you can get a boete.**
+**Times seen:** ▮ (1)
+**Clean mocks since last occurrence:** 0
+**Cost:** one question, but this trap is demonstrably in real papers: the
+oefentoets used today has vraag 39 — full container, holiday on Friday, pickup
+not till Wednesday — where *"u zet de container alvast op straat"* is offered
+and is wrong. Same shape.
+**The counter-evidence I already had:** vraag 5, same test, answered correctly —
+a bag beside a full container is a **boete voor bijplaatsing**. So "wrong place
+is fineable" is known; "right place, wrong time is fineable" is not.
+**The fix I'm drilling:** the container belongs on the street **on the ophaaldag
+only**. Full container and no collection before you leave → ask a neighbour to
+put it out, which is the answer the real exam wants.
+**Status:** 🔴
+
+### F-29 — restafval is the default when the stream isn't retrieved
+
+**Category:** KNM · wonen / afval
+**Pattern:** when the correct stream for an item doesn't come to mind, **grijze
+bak / restafval** goes down as the answer. It is never flagged as a guess,
+because restafval is a real answer for real items — so a retrieval failure and
+a genuine "wat overblijft" judgement look identical from the inside. Exactly
+the shape of [[F-01]]: a default filler that fires silently on a retrieval miss.
+**Trigger:** any item whose stream isn't known **within about two seconds**.
+Highest risk on things that aren't obviously a bottle, a jar or a newspaper.
+**First seen:** 2026-09-12, closing production of the afval session —
+**koffiedik → grijze bak** (it is gft) and **een halfvol potje verf → grijze
+bak** (it is KCA → milieustraat).
+**Times seen:** ▮▮ (2, same drill)
+**Clean mocks since last occurrence:** 0
+**Cost:** this is the most-tested waste error there is — the real oefentoets
+opens its waste block with *"chemisch afval mag in de container met groente-,
+fruit- en tuinafval"*, and **vraag 2 of today's own test was verf and batteries
+in the restafval, answered correctly.** So the fact is recognised in
+multiple choice and then lost fifteen minutes later in production. Recognition
+is not knowledge; this is the cleanest demonstration of that in the repo so far.
+**What I believed:** nothing wrong — that's the problem. There was no wrong
+belief to correct, only a missing retrieval and a default that covered for it.
+**The fix I'm drilling:** four categories that are **never** restafval, checked
+before the grey bin is ever chosen — **KCA** (verf, batterijen, olie,
+spaarlampen) → milieustraat of chemokar · **medicijnen** → apotheek · **grof
+huishoudelijk afval** → gemeente of milieustraat · **anything organic** → gft.
+If the answer was reached by elimination rather than by knowing, it is a guess:
+mark it and look it up afterwards. See [[afval-scheiden]].
+**Status:** 🔴
